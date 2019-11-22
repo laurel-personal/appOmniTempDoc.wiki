@@ -71,25 +71,25 @@ Policies also come in two basic "types" -- serivce-specific and classification-b
 
   Once that is done, when it comes time to create a policy, you simply specify a service-agnostic classification name such as "External User," and AppOmni takes care of implementing the rules for each individual service to which that policy applies.
 
-For more information see [Policies](#policies) and [Classifications](#classifications).
+For more information, see [Policies](#policies) and [Classifications](#classifications).
 
-Service Group
+**Service Group**
 
 A service group is how AppOmni takes your policies and applies them to a set of roles at a particular monitored service, to see if your policies are being met at that monitored service.
 
 To do this, AppOmni creates a bucket that combines:
 
--- Some roles that exist in a particular monitored service (who has access to what data in that specified monitored service/SaaS application)
+* Some roles that exist in a particular monitored service (who has access to what data in that specified monitored service/SaaS application)
 
-and
+  and
 
--- Your AppOmni policies (the data access that you told AppOmni you WANT for those types of users)
+* Your AppOmni policies (the data access that you told AppOmni you WANT for those types of users)
 
 Now that AppOmni knows what data access you want (specified in a policy or policies), for a specific set of users in a specific monitored service (specified in a role or roles), AppOmni can go in and take a look to see if your business intent is being met in that monitored service.
 
 In general, you bucket roles (and their policies) into into business-logic service groups. For example, you might create a "US Sales" service group that contains all the roles representing US-based salespeople.
 
-For more information see <link to Service Groups>
+For more information, see [Service Groups](#service-groups)
 
 # Setup
 
