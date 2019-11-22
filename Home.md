@@ -1,3 +1,16 @@
+[Introduction](#introduction)
+
+[Setup](#setup)
+
+[Policies](#policies)
+
+[Classifications](#classifications)
+
+[Service Groups](#service-groups)
+
+[Other Topics](#other-topics)
+
+
 # Introduction
 
 * Overview
@@ -5,6 +18,78 @@
 * [Glossary of Key Concepts](#glossary-of-key-concepts)
 
 * A Deeper Dive
+
+## Glossary of Key Concepts
+
+**Monitored Service**
+
+A monitored service is an external SaaS application (such as Salesforce, Box, Dropbox, or Slack) that AppOmni is monitoring to make sure the right people have access to the right data. At a high level, you tell AppOmni which users should see which data, and then AppOmni goes in and inspects the actual data access in the monitored service and reports any discrepancies.	
+
+**Role**
+
+A role is an AppOmni object that represents a group of users in a monitored service.
+
+An AppOmni role follows basic RBAC concepts, where if you have a number of users with the same permissions, you can represent all of them by choosing just one of them to act as the backing user that AppOmni uses for its role definition.
+
+How does this work?
+
+Suppose you want AppOmni to monitor a Salesforce instance called Acme. 
+
+Acme has 100 sales reps who all have the same permissions, and these permissions define what data they are allowed to see and manipulate. The reps have names like AcmeUser1, AcmeUser2, and so on.
+
+You decide to use AcmeUser1 as the "backing user" whose permissions will let AppOmni see what's going on with data usage at Acme, and you create a role in AppOmni called AcmeUser1 to summarize this set of permissions.
+
+What happens next?
+
+You use AppOmni to define a policy (Policy1) that says what data access YOU want the people represented by AcmeUser1 to have in your Acme Salesforce instance.
+
+AppOmni then compares what is actually happening with AcmeUser1 in your Acme Salesforce instance with the data access rules you defined in Policy1. 
+
+If what's actually happening does not correspond to what you said you want in your policy, AppOmni raises an issue, so that you can fix the problem in your Acme Salesforce instance.
+
+**Policy**
+
+A policy is a set of rules that you specify to indicate the type of data access that a particular group of users should have. For example, you might specify one set of rules (Policy1) for internal users and a different set of rules (Policy2) for external users.
+
+You create these policies within AppOmni. Then AppOmni goes out and looks at your monitored service (perhaps your Salesforce instance) to see if the rules in your internal and external policies are being carried out the way you want, to regulate the data access that internal and external users actually have.
+
+Policies come in two different flavors or "modes" -- security policies and functional policies:
+
+* Security policies describe the maximum data access that a user can have (whitelist) OR the access that a user is prohibited from having (blacklist).
+
+* Functional policies describe what access a user must have. IT teams use these policies to ensure that updates to SaaS applications do not cause business outages by removing access to data that users need to do their jobs.
+
+Policies also come in two basic "types" -- serivce-specific and classification-based. These refer to the steps you take to create the policy.
+
+* Service-specific. Here, when you create the policy, you explicity spell out the rules using the detailed terminology of a specific SaaS application such as Salesforce or Dropbox.
+
+* Classification-based. Here, you tell the policy to use the rules that come from an AppOmni "classification" that you already defined.  
+
+  In a nutshell, classifications are AppOmni's way of taking the details of how you define your rules for who should have access to what in various services (Salesforce, Dropbox, and so on) -- and then abstracting those rules into service-agnostic, generic common sense classifications such as "External User," "Internal User," and so on.
+
+  All the "heavy lifting" of translating the data exposure that you want for each service into the specific detailed terms required by each service is taken care of when you do the data mapping that is part of creating each classification.
+
+  Once that is done, when it comes time to create a policy, you simply specify a service-agnostic classification name such as "External User," and AppOmni takes care of implementing the rules for each individual service to which that policy applies.
+
+For more information see [Policies](#policies) and [Classifications](#classifications).
+
+Service Group
+
+A service group is how AppOmni takes your policies and applies them to a set of roles at a particular monitored service, to see if your policies are being met at that monitored service.
+
+To do this, AppOmni creates a bucket that combines:
+
+-- Some roles that exist in a particular monitored service (who has access to what data in that specified monitored service/SaaS application)
+
+and
+
+-- Your AppOmni policies (the data access that you told AppOmni you WANT for those types of users)
+
+Now that AppOmni knows what data access you want (specified in a policy or policies), for a specific set of users in a specific monitored service (specified in a role or roles), AppOmni can go in and take a look to see if your business intent is being met in that monitored service.
+
+In general, you bucket roles (and their policies) into into business-logic service groups. For example, you might create a "US Sales" service group that contains all the roles representing US-based salespeople.
+
+For more information see <link to Service Groups>
 
 # Setup
 
@@ -18,9 +103,6 @@
 
 # Service Groups
 
-# Other Topics!
+# Other Topics
 
-## Glossary of Key Concepts
-
-xxx
 
