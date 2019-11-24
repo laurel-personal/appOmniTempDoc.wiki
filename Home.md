@@ -93,6 +93,19 @@ In general, you bucket roles (and their policies) into into business-logic servi
 
 For more information, see [Service Groups](#service-groups)
 
+**Coverage and Representation of Monitored Service Users**
+
+Monitored service users are the actual people who have logins at a given service (like a Salesforce instance) that AppOmni is monitoring. 
+
+To use AppOmni effectively, the best practice is to create AppOmni roles that use RBAC principles to represent all of your users' permissions in a succinct and representative manner within AppOmni.
+
+As discussed in the **Roles** definition above, this means that if you have 100 sales reps who all have the same permissions, you can represent all of them by choosing just one of them to act as the backing user that AppOmni uses for its role definition.
+
+But suppose some of your users are not yet represented by an AppOmni role?
+
+You can identify these unrepresented users by going to your monitored service within your AppOmni instance and looking at the user representation bar, which shows you the users that are not yet represented (and therefore not yet monitored) by AppOmni.
+
+
 # Setup
 
 * Preparing for Setup
