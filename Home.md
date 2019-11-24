@@ -85,7 +85,7 @@ A service group includes:
 
   and
 
-* One or more of your AppOmni policies (the data access that you told AppOmni you WANT for those types of users)
+* One or more policies (the data access that you told AppOmni you WANT for those types of users)
 
 Now that AppOmni knows what data access you want (specified in a policy or policies), for a specific set of users in a specific monitored service (specified in a role or roles), AppOmni can go in and take a look to see if your business intent is being met in that monitored service.
 
