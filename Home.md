@@ -105,6 +105,28 @@ But suppose some of your users are not yet represented by an AppOmni role?
 
 You can identify these unrepresented users by going to your monitored service within your AppOmni instance and looking at the user representation bar, which shows you the users that are not yet represented (and therefore not yet monitored) by AppOmni.
 
+**Access Explorer**
+
+Having defined your roles, policies, and service groups, you can now take a look at what's actually going on in your particular monitored service.
+
+To do this, you use AppOmni's Access Explorer, which is an exploratory tool that helps you fine tune the data access that you want for your users.
+
+To use Access Explorer, you select a role within a given monitored service, and tell AppOmni to give you a scan of what users in that role can see and do. 
+
+How does this work?
+
+Suppose the role you chose to scan is for an external user of a Salesforce instance. The scan shows that this external user has access to (among other things) 100 accounts.
+
+You can then display the names of all 100 accounts, and go through them one by one, to see if you really want this external user to have access to each of them.
+
+If you find an account that this external user should not be able to access, you simply select that account and AppOmni tells you the specific configuration details that you need to adjust in Salesforce (or other monitored service).
+
+Connected apps
+
+In addition to the user data access information described above, Access Exporer can also tell you how many cloud-to-cloud connected applications are going into your monitored service.
+
+
+
 
 # Setup
 
