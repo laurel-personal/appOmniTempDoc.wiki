@@ -95,7 +95,7 @@ For more information, see [Service Groups](#service-groups)
 
 # Setup
 
-* What You Need to Do Beforehand
+* Preparing for Setup
 
 * Setup Day
 
