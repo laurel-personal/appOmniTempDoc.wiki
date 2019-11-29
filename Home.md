@@ -13,11 +13,27 @@
 
 # Introduction
 
-* Overview
+* [Overview](#overview)
 
 * [Glossary of Key Concepts](#glossary-of-key-concepts)
 
 * A Deeper Dive
+
+## Overview
+
+AppOmni provides continuous monitoring around who can see and do what with your data, compared to your business intent.
+
+Your data resides in many different systems, such as SalesForce, DropBox, Box, and so on. And within these systems, different people have different levels of access to your data. 
+
+Many of these systems have external exposures, such as customer support portals and partner areas, where non-company people can access your data. In addition, you may have many different internal use cases, where different people have different levels of internal access. For example, you may have management looking at financials, and contractors and interns looking at other data elements.
+
+Part of AppOmni's strength is that it monitors your data wherever it resides, to make sure that access to that data is consistent with your intent.
+
+**How does AppOmni do that?**
+
+At a high level, AppOmni takes an in depth look at the complex and inter-related permissions that all of your users have, and compares that information to the business-logic access that you want those users to have.
+
+Having determined the extent to which your business intent is or is not being met, AppOmni tells you how to fix it. This includes specific pointers to configuration settings in whatever system you are using, be it Salesforce, DropBox, or another system.
 
 ## Glossary of Key Concepts
 
