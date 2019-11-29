@@ -27,7 +27,7 @@ Your data resides in many different systems, such as SalesForce, DropBox, Box, a
 
 Many of these systems have external exposures, such as customer support portals and partner areas, where non-company people can access your data. In addition, you may have many different internal use cases, where different people have different levels of internal access. For example, you may have management looking at financials, and contractors and interns looking at other data elements.
 
-Part of AppOmni's strength is that it monitors your data wherever it resides, to make sure that access to that data is consistent with your intent.
+AppOmni's strength is that it monitors your data wherever it resides, to make sure that access to that data is consistent with your intent.
 
 **How does AppOmni do that?**
 
