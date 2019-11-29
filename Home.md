@@ -45,7 +45,7 @@ A monitored service is an external SaaS application (such as Salesforce, Box, or
 
 A role is an AppOmni object that represents a group of users in a monitored service.
 
-An AppOmni role follows basic RBAC concepts, where if you have a number of users with the same permissions, you can represent all of them by choosing just one of them to act as the backing user that AppOmni uses for its role definition.
+An AppOmni role follows basic RBAC concepts, where if you have a number of users with the same permissions, you represent all of them by choosing just one of them to act as the backing user that AppOmni uses for its role definition.
 
 How does this work?
 
@@ -75,13 +75,13 @@ Policies come in two different flavors or "modes" -- security policies and funct
 
 * Functional policies describe what access a user must have. IT teams use these policies to ensure that updates to SaaS applications do not cause business outages by removing access to data that users need to do their jobs.
 
-Policies also come in two basic "types" -- serivce-specific and classification-based. These refer to the steps you take to create the policy.
+Policies also come in two basic "types" -- service-specific and classification-based. These refer to the steps you take to create the policy.
 
 * Service-specific. Here, when you create the policy, you explicitly spell out the rules using the terms and configuration settings that are part of a specific SaaS application such as Salesforce or Dropbox.
 
 * Classification-based. Here, you tell the policy to use the rules that come from an AppOmni "classification" that you already defined.  
 
-  In a nutshell, classifications are AppOmni's way of taking the details of how you define your rules for who should have access to what in various services (Salesforce, Dropbox, and so on) -- and then abstracting those rules into service-agnostic, generic user-friendly classifications such as "External User," "Internal User," and so on.
+  **About classifciations.** In a nutshell, classifications are AppOmni's way of taking the details of how you define your rules for who should have access to what in various services (Salesforce, Dropbox, and so on) -- and then abstracting those rules into service-agnostic, generic user-friendly classification names such as "External User," "Internal User," and so on.
 
   All the "heavy lifting" of translating the data exposure that you want for each service into the specific configuration settings required by each service is taken care of when you do the data mapping that is part of creating a classification.
 
@@ -131,15 +131,15 @@ To use Access Explorer, you select a role within a given monitored service, and 
 
 How does this work?
 
-Suppose the role you chose to scan is for an external user of a Salesforce instance. The scan shows that this external user has access to (among other things) 100 accounts.
+Suppose the role you chose to scan is for an external user of a Salesforce instance. The scan shows that this external user has access to (among other things) 264 accounts.
 
-You can then display the names of all 100 accounts, and go through them one by one, to see if you really want this external user to have access to each of them.
+You can then display the names of all 264 accounts, and go through them one by one, to see if you really want this external user to have access to each of them.
 
 If you find an account that this external user should not be able to access, you simply select that account and AppOmni tells you the specific configuration details that you need to adjust in Salesforce (or other monitored service).
 
 Connected apps
 
-In addition to the user data access information described above, Access Exporer can also tell you how many cloud-to-cloud connected applications are going into your monitored service.
+In addition to the user data access information described above, Access Explorer can also tell you how many cloud-to-cloud connected applications are going into your monitored service.
 
 
 
