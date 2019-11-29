@@ -191,6 +191,12 @@ To add a role that corresponds to the permissions that belong to a "backing user
 
 ### Create a policy
 
+An AppOmni policy is a set of rules that specifies the type of data access that you want a group of users to have. For example, you might create a policy that says that external users can view accounts, but not edit them.
+
+Here is an example of how you might create this external users policy for a Salesforce system that you imported into AppOmni as a monitored service:
+
+
+
 
 
 
