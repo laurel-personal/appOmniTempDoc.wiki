@@ -33,7 +33,7 @@ AppOmni's strength is that it monitors your data wherever it resides, to make su
 
 At a high level, AppOmni takes an in depth look at the complex and inter-related permissions that all of your users have, and compares that information to the business-logic access that you want those users to have.
 
-Having determined the extent to which your business intent is or is not being met, AppOmni tells you how to fix it. This includes specific pointers to configuration settings in whatever system you are using, be it Salesforce, DropBox, or another system.
+Having determined the extent to which your business intent is or is not being met, AppOmni tells you how to fix it. This includes specific pointers to configuration settings in whatever systems you are using, be it Salesforce, DropBox, or another system.
 
 ## Glossary of Key Concepts
 
