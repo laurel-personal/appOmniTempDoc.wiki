@@ -27,7 +27,7 @@ Your data resides in many different systems, such as SalesForce, DropBox, Box, a
 
 Many of these systems have external exposures, such as customer support portals and partner areas, where non-company people can access your data. In addition, you may have many different internal use cases, where different people have different levels of internal access. For example, you may have management looking at financials, and contractors and interns looking at other data elements.
 
-AppOmni's strength is that it monitors your data wherever it resides, to make sure that access to that data is consistent with your intent.
+AppOmni monitors your data wherever it resides, to make sure that access to that data is consistent with your intent.
 
 **How does AppOmni do that?**
 
@@ -151,7 +151,7 @@ The basic steps are to:
 
 * Integrate your **monitored service** (for example, your Salesforce instance) into AppOmni.
 
-* Create an AppOmni **role** that corresponds to the permissions that belong to a "backing user" in your monitored service. Using RBAC principles, this "backing user" represents many users in the monitored service who share the same permission set. **Example:** You might create an AppOmni role that represents a Salesforce "External User" who has the permission to view an account, but not edit it.
+* Add an AppOmni **role** that corresponds to the permissions that belong to a "backing user" in your monitored service. Using RBAC principles, this "backing user" represents many users in the monitored service who share the same permission set. **Example:** You might create an AppOmni role that represents a Salesforce "External User" who has the permission to view an account, but not edit it.
 
 * Create a **policy** that specifies the data access that you want for a specific group of users, for example, the data access that you want external users to have.
 
@@ -180,6 +180,21 @@ The basic steps to integrate your SaaS system (in this example, your Salesforce 
    At this point, log in to Salesforce using your integration user's credentials.
 
    Once this is complete, your Salesforce instance is now integrated with AppOmni as a monitored service.
+
+## Add a role
+
+To add a role that corresponds to the permissions that belong to a "backing user" in your monitored service:
+
+* Menu > Monitored Services > select your monitored service > Add Role.
+
+  At this point, AppOmni will prompt you to login to your Salesforce (or other) instance and select the role that you want AppOmni to monitor. Adding roles is how you tell AppOmni who to monitor in your monitored service, to make sure that your data access goals are being met.
+
+## Create a policy
+
+
+
+
+
 
 
 
