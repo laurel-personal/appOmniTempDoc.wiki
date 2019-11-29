@@ -39,7 +39,7 @@ Having determined the extent to which your business intent is or is not being me
 
 **Monitored Service**
 
-A monitored service is an external SaaS application (such as Salesforce, Box, Dropbox, or Slack) that AppOmni is monitoring to make sure the right people have access to the right data. At a high level, you tell AppOmni which users should see which data, and then AppOmni goes in and inspects the actual data access in the monitored service and reports any discrepancies.	
+A monitored service is an external SaaS application (such as Salesforce, Box, or Dropbox) that AppOmni is monitoring to make sure the right people have access to the right data. At a high level, you tell AppOmni which users should see which data, and then AppOmni goes in and inspects the actual data access in the monitored service and reports any discrepancies.	
 
 **Role**
 
