@@ -141,6 +141,45 @@ Connected apps
 
 In addition to the user data access information described above, Access Explorer can also tell you how many cloud-to-cloud connected applications are going into your monitored service.
 
+## A Deeper Dive
+
+Here is an introductory "deep dive," into how you can integrate your monitored service with AppOmni, and then use AppOmni's roles, policies, service groups, and scans to fix whatever data security leaks you may have.
+
+This example uses Salesforce as the monitored service, but you can also apply these steps and principles to other AppOmni-supported monitored services.
+
+The basic steps are to:
+
+* Integrate your **monitored service** (for example, your Salesforce instance) with AppOmni.
+
+* Create an AppOmni **role** that corresponds to the permissions that belong to a "backing user" in your monitored service. Using RBAC principles, this "backing user" represents many users in the monitored service who share the same permission set. **Example:** You might create an AppOmni role that represents a Salesforce "External User" who has the permission to view an account, but not edit it.
+
+* Create a **policy** that specifies the data access that you want for a specific group of users, for example, the data access that you want external users to have.
+
+* Create a **service group** that tells AppOmni which roles (users that exist in different monitored services) to apply different policies to.
+
+* Once you have put those definitions in place, use AppOmni's Access Explorer **scan** feature to see what data security leaks you may have, and how to fix them.
+
+## Integrate your monitored service into AppOmni
+
+The basic steps to integrate your SaaS system (in this example, your Salesforce instance) into AppOmni are:
+
+1. Install the AppOmni for Salesforce package into your Salesforce instance.
+
+1. Create a dedicated "integration user" who will serve as a programmatic link between your Salesforce instance and AppOmni. 
+
+Grant this user the permissions that are defined in the following permission set that comes the AppOmni for Salesforce package:
+
+AppOmni Service Account - Unlimited Edition
+
+1. Using the integration user, authenticate the monitored service with AppOmni, so that AppOmni can monitor it.
+
+To do this via the AppOmni web interface:
+
+**Menu** (3 horizontal lines) > **Monitored Services** > **Add Monitored Service** > choose service type (Salesforce) > **Add**
+
+At this point, log in to Salesforce using your integration user's credentials.
+
+Once this is complete, your Salesforce instance is now integrated with AppOmni as a monitored service.
 
 
 
