@@ -163,7 +163,7 @@ The basic steps are to:
 
 The basic steps to integrate your SaaS system (in this example, your Salesforce instance) into AppOmni are:
 
-1. Install the AppOmni for Salesforce package into your Salesforce instance.
+1. Install the AppOmni for Salesforce package into your Salesforce instance. (For more information, see [Setup](#setup).]
 
 1. Create a dedicated "integration user" who will serve as a programmatic link between your Salesforce instance and AppOmni. 
 
