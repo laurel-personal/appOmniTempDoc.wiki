@@ -159,7 +159,7 @@ The basic steps are to:
 
 * Once you have put those definitions in place, use AppOmni's Access Explorer **scan** feature to see what data security leaks you may have, and how to fix them.
 
-## Integrate your monitored service into AppOmni
+### Integrate your monitored service into AppOmni
 
 The basic steps to integrate your SaaS system (in this example, your Salesforce instance) into AppOmni are:
 
@@ -181,7 +181,7 @@ The basic steps to integrate your SaaS system (in this example, your Salesforce 
 
    Once this is complete, your Salesforce instance is now integrated with AppOmni as a monitored service.
 
-## Add a role
+### Add a role
 
 To add a role that corresponds to the permissions that belong to a "backing user" in your monitored service:
 
@@ -189,7 +189,7 @@ To add a role that corresponds to the permissions that belong to a "backing user
 
   At this point, AppOmni will prompt you to login to your Salesforce (or other) instance and select the role that you want AppOmni to monitor. Adding roles is how you tell AppOmni who to monitor in your monitored service, to make sure that your data access goals are being met.
 
-## Create a policy
+### Create a policy
 
 
 
