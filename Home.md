@@ -39,9 +39,9 @@ Having determined the extent to which your business intent is or is not being me
 
 In addition to monitoring what users have access to what data, AppOmni includes other features such as:
 
-* Compare tool. This lets you select a role and:
+* Compare tool. This lets you select a user role and:
 
-  Compare by time. For example, compare what this role could do a week ago to what this role can do now.
+  Compare it by time. For example, compare what this role could do a week ago to what this role can do now.
 
   Compare this role to another role. For example, compare what Role A can do vs what Role B can do.
 
