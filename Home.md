@@ -186,7 +186,7 @@ The basic steps to integrate your SaaS system (in this example, your Salesforce 
 
 1. Create a dedicated "integration user" who will serve as a programmatic link between your Salesforce instance and AppOmni. 
 
-   Grant this user the permissions that are defined in the following permission set that comes the AppOmni for Salesforce package:
+   Grant this user the permissions that are defined in this permission set that comes with the AppOmni for Salesforce package:
 
    AppOmni Service Account - Unlimited Edition
 
@@ -196,17 +196,17 @@ The basic steps to integrate your SaaS system (in this example, your Salesforce 
 
    **Menu** (3 horizontal lines) > **Monitored Services** > **Add Monitored Service** > choose service type (Salesforce) > **Add**
 
-   At this point, log in to Salesforce using your integration user's credentials.
+   At this point, log in to Salesforce using the integration user's credentials.
 
-   Once this is complete, your Salesforce instance is now integrated with AppOmni as a monitored service.
+   Once this is complete, your Salesforce instance is integrated with AppOmni as a monitored service.
 
 ### Add a role
 
-To add a role that corresponds to the permissions that belong to a "backing user" in your monitored service:
+To add a role that corresponds to the permissions that belong to a "backing user" in your monitored service.
 
-* Menu > Monitored Services > select your monitored service > Add Role.
+**Menu** > **Monitored Services** > select your monitored service > **Add Role**.
 
-  At this point, AppOmni will prompt you to login to your Salesforce (or other) instance and select the role that you want AppOmni to monitor. Adding roles is how you tell AppOmni who to monitor in your monitored service, to make sure that your data access goals are being met.
+At this point, AppOmni prompts you to login to your Salesforce (or other) instance and select the role that you want AppOmni to monitor. Adding roles is how you tell AppOmni who to monitor in your monitored service, to make sure that your data access goals are being met.
 
 ### Create a policy
 
