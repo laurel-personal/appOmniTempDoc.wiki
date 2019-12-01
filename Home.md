@@ -35,6 +35,26 @@ At a high level, AppOmni takes an in depth look at the complex and inter-related
 
 Having determined the extent to which your business intent is or is not being met, AppOmni tells you how to fix it. This includes specific pointers to configuration settings in whatever SaaS systems you are using.
 
+**Other features**
+
+In addition to monitoring what users have access to what data, AppOmni includes other features such as:
+
+* Compare tool. This lets you select a role and:
+
+-- Compare it by time. For example, compare what this role could do a week ago to what this role can do now.
+
+-- Compare this role to another role. For example, compare what Role A can do vs what Role B can do.
+
+* Report library. Reports include:
+
+-- Connected apps. What other cloud apps are (or were) connected to your monitored service during a time period you specify.
+
+-- Setup changes. View setup changes by type and by user.
+
+-- Access reports. Lets you take a look at what any particular user did during a specified time period.
+
+
+
 ## Glossary of Key Concepts
 
 **Monitored Service**
