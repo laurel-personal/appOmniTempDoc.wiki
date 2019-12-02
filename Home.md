@@ -246,6 +246,14 @@ To create this sample policy:
 
 1. Select **Save & Configure**.
 
+1. For this Salesforce-specific example, set the following permissions for the **Account** target object:
+
+   Read
+ 
+   Create
+
+   Do not grant any other permissions. (For example, any users being monitored by this policy can not edit a Salesforce Account object.) 
+
 
 
 
