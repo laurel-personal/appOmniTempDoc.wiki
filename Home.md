@@ -274,7 +274,7 @@ To create a service group:
 
 1. **Menu** > **Service Groups** > **Add Service Group** > specify the name of the service group (in this example AcmeExternalAccess). The AcmeExternalAccess service group appears in the list of service groups.
 
-1. Select **AcmeExternalAccess** and click **Add Role**.
+1. Start by adding a role. Select **AcmeExternalAccess** and click **Add Role**.
    
    For this example, set the following values for this role:
 
@@ -285,6 +285,12 @@ To create a service group:
    **Add existing role** = Yes
    
    From the **role drop down list**, select AcmeExternalUser.
+
+1. Now add a policy. From the **AcmeExternalAccess** page, select **Add Policy"".
+
+   From the drop down list, select the policy you want. In this example, select ExternalUserPolicy.
+
+
 
 
 
