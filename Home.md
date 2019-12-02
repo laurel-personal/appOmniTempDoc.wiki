@@ -290,15 +290,9 @@ To create a service group:
 
    From the drop down list, select the policy you want. In this example, select ExternalUserPolicy.
 
+### Scan, analyze and fix data leaks
 
-
-
-
-
-
-
-
-
+to be continued
 
 # Setup
 
