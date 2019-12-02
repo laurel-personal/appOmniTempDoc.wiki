@@ -178,7 +178,7 @@ The basic steps are to:
 
 * Integrate your **monitored service** (for example, your Salesforce instance) into AppOmni.
 
-* Add an AppOmni **role** that corresponds to the permissions that belong to a "backing user" in your monitored service. Using RBAC principles, this "backing user" represents many users in the monitored service who share the same permission set. **Example:** You might create an AppOmni role that represents a Salesforce "External User" who has the permission to view an account, but not edit it.
+* Add an AppOmni **role** that corresponds to the permissions that belong to a "backing user" in your monitored service. Using RBAC principles, this "backing user" represents many users in the monitored service who share the same permission set. **Example:** You might create an AppOmni role that represents a Salesforce "External User" who has the permission to read an Account object, but but not edit it.
 
 * Create a **policy** that specifies the data access that you want for a specific group of users, for example, the data access that you want external users to have.
 
@@ -246,11 +246,9 @@ To create this sample policy:
 
 1. Select **Save & Configure**.
 
-1. For this Salesforce-specific example, set the following permissions for the **Account** target object:
+1. For this Salesforce-specific example, set the following permission for the **Account** target object:
 
    Read
- 
-   Create
 
    Do not grant any other permissions. (For example, any users being monitored by this policy can not edit a Salesforce Account object.) 
 
