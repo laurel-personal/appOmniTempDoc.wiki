@@ -214,7 +214,7 @@ The basic steps to integrate your SaaS system (in this example, your Salesforce 
 
 Add a role. A role represents users at a *specific monitored service*.
 
-To add a role that corresponds to the permissions that belong to a "backing user" in your monitored service.
+To add a role that corresponds to the permissions that belong to a "backing user" in your monitored service:
 
 **Menu** > **Monitored Services** > select your monitored service > **Add Role**.
 
@@ -228,9 +228,11 @@ An AppOmni policy is a set of rules that specifies the type of data access that 
 
 A policy is not tied to a specific monitored service -- any monitored service of a given type (such as another Salesforce instance) can use any policy of that same type.
 
-> Sample policy name: ExternalUserPolicy
+> Sample policy name: This example creates a whitelist security policy called ExternalUserPolicy.
 
-To create a policy: 
+To create this sample policy:
+
+Menu > Policies > Security Policies > Add Policy
 
 
 
