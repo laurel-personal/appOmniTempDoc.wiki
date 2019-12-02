@@ -224,7 +224,7 @@ At this point, AppOmni prompts you to login to your Salesforce (or other) instan
 
 ### Create a policy
 
-An AppOmni policy is a set of rules that specifies the type of data access that you want a group of users to have. For example, you might create a policy that says that external users can view accounts, but not edit them.
+An AppOmni policy is a set of rules that specifies the type of data access that you want a group of users to have. For example, you might create a policy that says that external users can read accounts, but not edit them.
 
 A policy is not tied to a specific monitored service -- any monitored service of a given type (such as another Salesforce instance) can use any policy of that same type.
 
@@ -265,6 +265,22 @@ Suppose you create a service group called AcmeExtenalAccess.
 You add the role AcmeExternalUser and the policy ExternalUserPolicy to this service group.
 
 This tells AppOmni to take a look at the data access that the users represented by the AcmeExternalUser role have, and then compare that access to the rules in the ExternalUserPolicy. If the users have access permissions that do not conform to the policy, AppOmni reports an issue.
+
+To create a service group:
+
+1. **Menu** > **Service Groups** > **Add Service Group** > specify the name of the service group (in this example AcmeExternalAccess). The AcmeExternalAccess service group appears in the list of service groups.
+
+1. Select **AcmeExternalAccess** and click **Add Role**.
+   
+   For this example, set the following values for this role:
+
+   Service type = Salesforce
+   
+   Service = AcmeSalesforceInstance
+   
+   Add existing role = Yes
+   
+   From the role drop down list, select AcmeExternalUser.
 
 
 
