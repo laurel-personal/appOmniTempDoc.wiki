@@ -264,7 +264,7 @@ Suppose you create a service group called AcmeExtenalAccess.
 
 You add the role AcmeExternalUser and the policy ExternalUserPolicy to this service group.
 
-This tells AppOmni to take a look at the data access that the users represented by the AcmeExternalUser role have, and then compare that access by the rules in the ExternalUserPolicy. If the users have access permissions that do not conform to the policy, AppOmni reports an issue.
+This tells AppOmni to take a look at the data access that the users represented by the AcmeExternalUser role have, and then compare that access to the rules in the ExternalUserPolicy. If the users have access permissions that do not conform to the policy, AppOmni reports an issue.
 
 
 
