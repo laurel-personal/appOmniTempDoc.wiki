@@ -260,9 +260,13 @@ A service group binds a role (or roles) to a policy (or policies). This tells Ap
 
 Continuing with the example values above: 
 
-Suppose you create a service group called AcmeExtenalAccess.
+Suppose you create a service group called AcmeExtenalAccess. You add the role AcmeExternalUser and the policy ExternalUserPolicy to this service group:
 
-You add the role AcmeExternalUser and the policy ExternalUserPolicy to this service group.
+> Service group = AcmeExternalAccess
+
+>   Included role = AcmeExternalUser
+
+>   Included policy = ExternalUserPolicy
 
 This tells AppOmni to take a look at the data access that the users represented by the AcmeExternalUser role have, and then compare that access to the rules in the ExternalUserPolicy. If the users have access permissions that do not conform to the policy, AppOmni reports an issue.
 
