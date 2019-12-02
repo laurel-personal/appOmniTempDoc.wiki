@@ -252,6 +252,20 @@ To create this sample policy:
 
    Do not grant any other permissions. (For example, any users being monitored by this policy can not edit a Salesforce Account object.) 
 
+### Create a service group
+
+A service group binds a role (or roles) to a policy (or policies). This tells AppOmni to apply the given policy (or policies) to the specified role (or roles) when it scans the data access at a monitored service.
+
+> Sample service group name: *AcmeExternalAccess*
+
+Continuing with the example values above: 
+
+Suppose you create a service group called AcmeExtenalAccess.
+
+You add the role AcmeExternalUser and the policy ExternalUserPolicy to this service group.
+
+This tells AppOmni to take a look at the data access that the users represented by the AcmeExternalUser role have, and then compare that access by the rules in the ExternalUserPolicy. If the users have access permissions that do not conform to the policy, AppOmni reports an issue.
+
 
 
 
