@@ -232,14 +232,21 @@ A policy is not tied to a specific monitored service -- any monitored service of
 
 To create this sample policy:
 
-**Menu** > **Policies** > **Add Policy** > **Create New Security Policy*
+1. **Menu** > **Policies** > **Add Policy** > **Create New Security Policy**
 
-The New Security Policy window appears. For this example:
+1. The New Security Policy window appears. For this example:
 
-Name = ExternalUserPOlicy
-Type = Service
-Mode = Whitelist
-Service = Salesforce
+   **Name** = ExternalUserPolicy
+
+   **Type** = Service
+
+   **Mode** = Whitelist
+
+   **Service** = Salesforce
+
+1. Select **Save & Configure**.
+
+
 
 
 
