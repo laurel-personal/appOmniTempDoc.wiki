@@ -140,13 +140,23 @@ But suppose some of your users are not yet represented by an AppOmni role?
 
 You can identify these unrepresented users by going to your monitored service within your AppOmni instance and looking at the user representation bar, which shows you the users that are not yet represented (and therefore not yet monitored) by AppOmni.
 
-**Access Explorer**
+Coverage. AppOmni "coverage" refers to a user who is represented by role that is attached (via a service group) to an active policy. 
 
-Having defined your roles, policies, and service groups, you can now take a look at what's actually going on in your particular monitored service.
+**AppOmni Scans**
 
-To do this, you use AppOmni's Access Explorer, which is an exploratory tool that helps you fine tune the data access that you want for your users.
+Once you have added your monitored service to AppOmni, and defined your roles, policies, and service groups, AppOmni starts periodically scanning your system and reporting on the health of your data access, compared to your business intent.
 
-To use Access Explorer, you select a role within a given monitored service, and tell AppOmni to give you a scan of what users in that role can see and do. 
+You can view the results of these scans using these AppOmni tools:
+
+* Dashboard
+
+* Access Explorer
+
+The AppOmni **dashboard** is a high level way to view the health of your system. It includes a line graph that shows the number of "issues" (data access configurations that do not conform to your intent) present in your monitored service at various points in time. You can display these issues either by either policy or by monitored service. 
+
+You can then drill down through any displayed policy or service to discover the roles that caused the issues.
+
+Having discovered non-compliant roles, you can use **access explorer**, to select a role within a given monitored service, and display exactly what users in that role can see and do. 
 
 How does this work?
 
@@ -156,9 +166,7 @@ You can then display the names of all 264 accounts, and go through them one by o
 
 If you find an account that this external user should not be able to access, you simply select that account and AppOmni tells you the specific configuration details that you need to adjust in Salesforce (or other monitored service).
 
-Connected apps
-
-In addition to the user data access information described above, Access Explorer can also tell you how many cloud-to-cloud connected applications are going into your monitored service.
+Connected apps. In addition to the user data access information described above, Access Explorer can also tell you how many cloud-to-cloud connected applications are going into your monitored service.
 
 ## A Deeper Dive
 
@@ -176,7 +184,7 @@ The basic steps are to:
 
 * Create a **service group** that tells AppOmni which roles (users that exist in different monitored services) to apply different policies to.
 
-* Once you have put those definitions in place, use AppOmni's Access Explorer **scan** feature to see what data security leaks you may have, and how to fix them.
+* Once you have put those definitions in place, use AppOmni's  **scan** features to see what data security leaks you may have, and how to fix them.
 
 ### Integrate your monitored service into AppOmni
 
@@ -184,7 +192,7 @@ The basic steps to integrate your SaaS system (in this example, your Salesforce 
 
 1. Install the AppOmni for Salesforce package into your Salesforce instance. (For more information, see [Setup](#setup).]
 
-1. Create a dedicated "integration user" who will serve as a programmatic link between your Salesforce instance and AppOmni. 
+1. Within Salesforce, create a dedicated "integration user" who will serve as a programmatic link between your Salesforce instance and AppOmni. 
 
    Grant this user the permissions that are defined in this permission set that comes with the AppOmni for Salesforce package:
 
@@ -200,7 +208,11 @@ The basic steps to integrate your SaaS system (in this example, your Salesforce 
 
    Once this is complete, your Salesforce instance is integrated with AppOmni as a monitored service.
 
+> Sample monitored service name: AcmeSalesforceInstance
+
 ### Add a role
+
+Add a role. A role represents users at a *specific monitored service*.
 
 To add a role that corresponds to the permissions that belong to a "backing user" in your monitored service.
 
@@ -208,17 +220,17 @@ To add a role that corresponds to the permissions that belong to a "backing user
 
 At this point, AppOmni prompts you to login to your Salesforce (or other) instance and select the role that you want AppOmni to monitor. Adding roles is how you tell AppOmni who to monitor in your monitored service, to make sure that your data access goals are being met.
 
+> Sample role name: AcmeExternalUser
+
 ### Create a policy
 
 An AppOmni policy is a set of rules that specifies the type of data access that you want a group of users to have. For example, you might create a policy that says that external users can view accounts, but not edit them.
 
-Here is an example of how you might create this external users policy for a Salesforce system that you imported into AppOmni as a monitored service:
+A policy is not tied to a specific monitored service -- any monitored service of a given type (such as another Salesforce instance) can use any policy of that same type.
 
+> Sample policy name: ExternalUserPolicy
 
-
-
-
-
+To create a policy: 
 
 
 
