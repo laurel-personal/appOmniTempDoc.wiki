@@ -100,7 +100,7 @@ Policies also come in two basic "types" -- service-specific and classification-b
 
 * Classification-based. Here, you tell the policy to use the rules that come from an AppOmni "classification" that you already defined.  
 
-  **About classifcations.** In a nutshell, classifications are AppOmni's way of taking the details of how you define your rules for who should have access to what in various services (Salesforce, Dropbox, and so on) -- and then abstracting those rules into service-agnostic, generic user-friendly classification names such as "External User," "Internal User," and so on.
+  **About classifications.** In a nutshell, classifications are AppOmni's way of taking the details of how you define your rules for who should have access to what in various services (Salesforce, Dropbox, and so on) -- and then abstracting those rules into service-agnostic, generic user-friendly classification names such as "External User," "Internal User," and so on.
 
   All the "heavy lifting" of translating the data exposure that you want for each service into the specific configuration settings required by each service is taken care of when you do the data mapping that is part of creating a classification.
 
@@ -264,9 +264,9 @@ Suppose you create a service group called AcmeExtenalAccess. You add the role Ac
 
 > Service group = AcmeExternalAccess
 
-  > Included role = AcmeExternalUser
+  >    Included role = AcmeExternalUser
 
-  > Included policy = ExternalUserPolicy
+  >    Included policy = ExternalUserPolicy
 
 This tells AppOmni to take a look at the data access that the users repesented by the AcmeExternalUser role have, and then compare that access to the rules in the ExternalUserPolicy. If the users have access permissions that do not conform to the policy, AppOmni reports an issue.
 
@@ -278,13 +278,13 @@ To create a service group:
    
    For this example, set the following values for this role:
 
-   Service type = Salesforce
+   **Service type** = Salesforce
    
-   Service = AcmeSalesforceInstance
+   **Service** = AcmeSalesforceInstance
    
-   Add existing role = Yes
+   **Add existing role** = Yes
    
-   From the role drop down list, select AcmeExternalUser.
+   From the **role drop down list**, select AcmeExternalUser.
 
 
 
