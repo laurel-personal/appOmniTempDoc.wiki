@@ -100,7 +100,7 @@ Policies also come in two basic "types" -- service-specific and classification-b
 
 * Classification-based. Here, you tell the policy to use the rules that come from an AppOmni "classification" that you already defined.  
 
-  **About classifciations.** In a nutshell, classifications are AppOmni's way of taking the details of how you define your rules for who should have access to what in various services (Salesforce, Dropbox, and so on) -- and then abstracting those rules into service-agnostic, generic user-friendly classification names such as "External User," "Internal User," and so on.
+  **About classifcations.** In a nutshell, classifications are AppOmni's way of taking the details of how you define your rules for who should have access to what in various services (Salesforce, Dropbox, and so on) -- and then abstracting those rules into service-agnostic, generic user-friendly classification names such as "External User," "Internal User," and so on.
 
   All the "heavy lifting" of translating the data exposure that you want for each service into the specific configuration settings required by each service is taken care of when you do the data mapping that is part of creating a classification.
 
@@ -208,7 +208,7 @@ The basic steps to integrate your SaaS system (in this example, your Salesforce 
 
    Once this is complete, your Salesforce instance is integrated with AppOmni as a monitored service.
 
-> Sample monitored service name: AcmeSalesforceInstance
+> Sample monitored service name: *AcmeSalesforceInstance*
 
 ### Add a role
 
@@ -220,7 +220,7 @@ To add a role that corresponds to the permissions that belong to a "backing user
 
 At this point, AppOmni prompts you to login to your Salesforce (or other) instance and select the role that you want AppOmni to monitor. Adding roles is how you tell AppOmni who to monitor in your monitored service, to make sure that your data access goals are being met.
 
-> Sample role name: AcmeExternalUser
+> Sample role name: *AcmeExternalUser*
 
 ### Create a policy
 
@@ -228,11 +228,21 @@ An AppOmni policy is a set of rules that specifies the type of data access that 
 
 A policy is not tied to a specific monitored service -- any monitored service of a given type (such as another Salesforce instance) can use any policy of that same type.
 
-> Sample policy name: This example creates a whitelist security policy called ExternalUserPolicy.
+> Sample policy name: This example creates a whitelist security policy called *ExternalUserPolicy*.
 
 To create this sample policy:
 
-Menu > Policies > Security Policies > Add Policy
+**Menu** > **Policies** > **Add Policy** > **Create New Security Policy*
+
+The New Security Policy window appears. For this example:
+
+Name = ExternalUserPOlicy
+Type = Service
+Mode = Whitelist
+Service = Salesforce
+
+
+
 
 
 
