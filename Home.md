@@ -308,7 +308,7 @@ The dashboard also lists summary information for all policies.
 
 Continuing with the sample values above:
 
-1. Find the policy you just created, called ExternalUserPolicy. The policy display includes the number of open issues that this policy has. Assume AppOmni reports that this policy has 10 open issues.
+1. Find the policy you just created -- the ExternalUserPolicy. The policy display includes the number of open issues that this policy has. Assume AppOmni reports that this policy has 10 open issues.
 
 1. Click the number 10 to display the scan results for the ExternalUserPolicy.
 
