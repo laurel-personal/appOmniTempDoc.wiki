@@ -344,7 +344,7 @@ For example, Acme Inc. may have 5 roles representing:
 
 1. EU-based Executive
 
-They can then create the following service groups which include the appropriate roles:
+Acme can then create the following service groups, which include the appropriate roles:
 
 * US Employees
    - Contains 1, 2, 3
