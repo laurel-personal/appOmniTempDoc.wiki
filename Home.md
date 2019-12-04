@@ -290,9 +290,29 @@ To create a service group:
 
    From the drop down list, select the policy you want. In this example, select ExternalUserPolicy.
 
-### Scan, analyze and fix data leaks
+### Analyze and fix data leaks
 
-to be continued
+AppOmni automatically uses your role, policy, and service group definitions to scan the data access at your service.
+
+At this point, you can examine the scan results and see what (if any) issues you have.
+
+Start by taking a look at the dashboard:
+
+**Menu** > **Dashboard**
+
+The dashboard shows a line graph that visually represents how many issues each policy had at any given point in time. A "spike" in the graph means that a policy's issues increased dramatically at the specified time.
+
+The dashboard also lists summary information for all policies.
+
+Continuing with the sample values above:
+
+1. Find the policy you just created, called ExternalUserPolicy. The policy display includes the number of open issues that this policy has. Assume AppOmni reports that this policy has 10 open issues.
+
+1. Click the number 10 to display the scan results for the ExternalUserPolicy.
+
+1. In this example, assume that you are interested only in issues that belong to your monitored service, AcmeSalesforceInstance. Scroll down the scan results page until you see the **Filters** box, and use the **Filter by Service drop down** to select AcmeSalesforceInstance. 
+
+TO DO: to be continued
 
 # Setup
 
