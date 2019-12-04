@@ -218,7 +218,9 @@ To add a role that corresponds to the permissions that belong to a "backing user
 
 **Menu** > **Monitored Services** > select your monitored service > **Add Role**.
 
-At this point, AppOmni prompts you to login to your Salesforce (or other) instance and select the role that you want AppOmni to monitor. Adding roles is how you tell AppOmni who to monitor in your monitored service, to make sure that your data access goals are being met.
+At this point, AppOmni prompts you to login to your Salesforce (or other) instance and select the Salesforce (or other) user that you want AppOmni to use as the "backing user" for the role that AppOmni will monitor. 
+
+Adding roles is how you tell AppOmni who to monitor in your monitored service, to make sure that your data access goals are being met.
 
 > Sample role name: *AcmeExternalUser*
 
