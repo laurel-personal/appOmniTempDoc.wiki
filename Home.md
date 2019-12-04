@@ -314,7 +314,12 @@ Continuing with the sample values above:
 
 1. In this example, assume that you are interested only in issues that belong to your monitored service, AcmeSalesforceInstance. Scroll down the scan results page until you see the **Filters** box, and use the **Filter by Service drop down** to select AcmeSalesforceInstance. 
 
-TO DO: to be continued
+1. For the purposes of this example, assume that the first issue you see states that one role (represented by the number 1 in the Roles column) can delete an Attachment object. The reason this shows up in the issues page is that users represented by this role are NOT supposed to be able to do this, according to your ExternalUserPolicy.
+
+1. To fix this, you first need to find out what role has these incorrect permissions. To do this, click the number in the Roles column (in this example, 1). AppOmni displays the role name, which in this example is AcmeExternalUser. 
+
+1. Seeing as you already filtered the scan results page to show just the results for the AcmeSalesforceInstance service, you can now go into your Salesforce instance and fix the attachments permissions for the AcmeExternalUser.
+
 
 # Setup
 
