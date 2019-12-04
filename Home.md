@@ -306,6 +306,41 @@ to be continued
 
 # Service Groups
 
+TO DO: add service group intro text
+
+Then include this:
+
+Service groups are typically used to represent business groupings of roles. They are many-to-many nexuses for related roles. Service groups are service type-agnostic, meaning that you can add roles of any service type to any service group.
+
+For example, Acme Inc. may have 5 roles representing:
+
+1. US-based Executive
+
+1. US Salesperson
+
+1. US-based Engineer
+
+1. EU Salesperson
+
+1. EU-based Executive
+
+They can then create the following service groups which include the appropriate roles:
+
+* US Employees
+   - Contains 1, 2, 3
+
+* EU Employees
+    - Contains 4, 5
+
+* Sales
+    - Contains 2, 4
+
+* Engineers
+    - Contains 3
+
+* Executives
+    - Contains 1, 5
+
 # Other Topics
 
 
