@@ -194,7 +194,7 @@ The basic steps to integrate your SaaS system (in this example, your Salesforce 
 
 1. Within Salesforce, create a dedicated "integration user" who will serve as a programmatic link between your Salesforce instance and AppOmni. 
 
-   Grant this user the permissions that are defined in this permission set that comes with the AppOmni for Salesforce package:
+   Grant this user the permissions that are defined in the following permission set, which comes with the AppOmni for Salesforce package:
 
    AppOmni Service Account - Unlimited Edition
 
@@ -262,19 +262,19 @@ A service group binds a role (or roles) to a policy (or policies). This tells Ap
 
 Continuing with the example values above: 
 
-Suppose you create a service group called AcmeExtenalAccess. You add the role AcmeExternalUser and the policy ExternalUserPolicy to this service group:
+Suppose you create a service group called *AcmeExtenalAccess*. You add the role *AcmeExternalUser* and the policy *ExternalUserPolicy* to this service group:
 
-> Service group = *AcmeExternalAccess*
+  >    Service group = *AcmeExternalAccess*
 
   >    Included role = *AcmeExternalUser*
 
   >    Included policy = *ExternalUserPolicy*
 
-This tells AppOmni to take a look at the data access that the users represented by the AcmeExternalUser role have, and then compare that access to the rules in the ExternalUserPolicy. If the users have access permissions that do not conform to the policy, AppOmni reports an issue.
+This tells AppOmni to take a look at the data access that the users represented by the *AcmeExternalUser* role have, and then compare that access to the rules in the *ExternalUserPolicy*. If the users have access permissions that do not conform to the policy, AppOmni reports an issue.
 
 To create a service group:
 
-1. **Menu** > **Service Groups** > **Add Service Group** > specify the name of the service group (in this example AcmeExternalAccess). The AcmeExternalAccess service group appears in the list of service groups.
+1. **Menu** > **Service Groups** > **Add Service Group** > specify the name of the service group (in this example *AcmeExternalAccess*). The *AcmeExternalAccess* service group appears in the list of service groups.
 
 1. Start by adding a role. Select **AcmeExternalAccess** and click **Add Role**.
    
@@ -290,13 +290,11 @@ To create a service group:
 
 1. Now add a policy. From the **AcmeExternalAccess** page, select **Add Policy**.
 
-   From the drop down list, select the policy you want. In this example, select ExternalUserPolicy.
+   From the drop down list, select the policy you want. In this example, select *ExternalUserPolicy*.
 
 ### Analyze and fix data leaks
 
-AppOmni automatically uses your role, policy, and service group definitions to scan the data access at your service.
-
-At this point, you can examine the scan results and see what (if any) issues you have.
+AppOmni automatically uses your role, policy, and service group definitions to scan the data access at your service. Once AppOmni does a scan, you can examine the scan results and see what (if any) issues you have.
 
 Start by taking a look at the dashboard:
 
@@ -308,20 +306,35 @@ The dashboard also lists summary information for all policies.
 
 Continuing with the sample values above:
 
-1. Find the policy you just created -- the ExternalUserPolicy. The policy display includes the number of open issues that this policy has. Assume AppOmni reports that this policy has 10 open issues.
+1. Find the policy you just created -- the *ExternalUserPolicy*. The policy display includes the number of open issues that this policy has. Assume AppOmni reports that this policy has 10 open issues.
 
-1. Click the number 10 to display the scan results for the ExternalUserPolicy.
+1. Click the number 10 to display the scan results for the *ExternalUserPolicy*.
 
-1. In this example, assume that you are interested only in issues that belong to your monitored service, AcmeSalesforceInstance. Scroll down the scan results page until you see the **Filters** box, and use the **Filter by Service drop down** to select AcmeSalesforceInstance. 
+1. In this example, assume that you are interested only in issues that belong to your monitored service, *AcmeSalesforceInstance*. Scroll down the scan results page until you see the **Filters** box, and use the **Filter by Service drop down** to select *AcmeSalesforceInstance*. 
 
-1. For the purposes of this example, assume that the first issue you see states that one role (represented by the number 1 in the Roles column) can delete an Attachment object. The reason this shows up in the issues page is that users represented by this role are NOT supposed to be able to do this, according to your ExternalUserPolicy.
+1. For the purposes of this example, assume that the first issue you see states that one role (represented by the number 1 in the Roles column) can edit an Account object. The reason this shows up in the issues page is that users represented by this role are NOT supposed to be able to do this, according to your *ExternalUserPolicy*.
 
-1. To fix this, you first need to find out what role has these incorrect permissions. To do this, click the number in the Roles column (in this example, 1). AppOmni displays the role name, which in this example is AcmeExternalUser. 
+1. To fix this, you first need to find out what role has these incorrect permissions. To do this, click the number in the Roles column (in this example, 1). AppOmni displays the role name, which in this example is *AcmeExternalUser*. 
 
-1. Seeing as you already filtered the scan results page to show just the results for the AcmeSalesforceInstance service, you can now go into your Salesforce instance and fix the attachments permissions for the AcmeExternalUser.
+1. Seeing as you already filtered the scan results page to show just the results for the *AcmeSalesforceInstance* service, you can now go into your Salesforce instance and fix the Account permissions for the Salesforce users represented by AppOmni's *AcmeExternalUser* role.
 
-TO DO: Questions - how does Access Explorer fit in here? In the demo sandbox, there is no way to, for example, click on a column number in the "Accounts" role to see exactly what accounts the users with this role have access to. ???
+**But what if you need a more granular look into exactly what Accounts these external Salesforce users can edit?**
 
+There may be times when you need to examine the actual data elements that a user has access to in a specific service, in order to see if the existing permissions are or are not correct.
+
+To do this, you can use the AppOmni **Access Explorer," which lets you examine a service's exposed data from a specific user's point of view.
+
+1. **Menu** > **Access Explorer** 
+
+1. The top level Access Explorer page appears. For this example, set the following values from the drop down menus:
+
+   **Service type** = Salesforce
+   
+   **Service** = AcmeSalesforceInstance
+
+   **Role** = AcmeExternalUser
+
+   
 
 # Setup
 
