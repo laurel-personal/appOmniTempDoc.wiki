@@ -322,7 +322,7 @@ Continuing with the sample values above:
 
 There may be times when you need to examine the actual data elements that a user has access to in a specific service, in order to see if the existing permissions are or are not correct.
 
-To do this, you can use the AppOmni **Access Explorer," which lets you examine a service's exposed data from a specific user's point of view.
+To do this, you can use the AppOmni **Access Explorer**, which lets you examine a service's exposed data from a specific user's point of view.
 
 1. **Menu** > **Access Explorer** 
 
@@ -333,6 +333,16 @@ To do this, you can use the AppOmni **Access Explorer," which lets you examine a
    **Service** = AcmeSalesforceInstance
 
    **Role** = AcmeExternalUser
+   
+   **Select Scan** = Select the most recent scan
+
+   Click **Explore**. 
+
+1. The Access Explorer scan results page appears. Click the **Objects** column header to display the Salesforce objects that a user with the *AcmeExternalUser* role has.
+
+1. In the **Target Object** column, find the **Account** object. Click the integer that appears in the **# of Accessible Records" field for the **Account** object.
+
+   This displays the actual names of the Salesforce objects that this user can (in this example) edit. Taking a look at each object can help you determine whether an external user should or should not have edit permissions, and you can adjust your Salesforce configuration and/or your AppOmni policies accordingly.
 
    
 
