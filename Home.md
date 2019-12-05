@@ -320,6 +320,8 @@ Continuing with the sample values above:
 
 1. Seeing as you already filtered the scan results page to show just the results for the AcmeSalesforceInstance service, you can now go into your Salesforce instance and fix the attachments permissions for the AcmeExternalUser.
 
+TO DO: Questions - how does Access Explorer fit in here? In the demo sandbox, there is no way to, for example, click on a column number in the "Accounts" role to see exactly what accounts the users with this role have access to. ???
+
 
 # Setup
 
