@@ -25,9 +25,9 @@ AppOmni provides continuous monitoring around who can see and do what with a com
 
 Data resides in many different SaaS systems, such as Salesforce, Dropbox, Box, and so on. Within these systems, different people have different levels of access to data. 
 
-Many of these systems have public-facing components, such as customer support portals and partner areas, where external users can access your data. In addition, you may have many different internal use cases, where different people have different levels of internal access. For example, you may have management looking at financials, and contractors and interns looking at other data elements.
+Many of these systems have public-facing components, such as customer support portals and partner areas, where external users can access your data. In addition, there may be many different internal use cases, where different people have different levels of internal access. For example, management may look at financials, and contractors and interns may look at other data elements.
 
-AppOmni monitors your data wherever it resides, to make sure that access to that data is consistent with your intent.
+AppOmni monitors who has access to data wherever it resides, to make sure that access to that data is consistent with your intent.
 
 **How does AppOmni do that?**
 
