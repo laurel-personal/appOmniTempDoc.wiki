@@ -41,17 +41,17 @@ In addition to monitoring what users have access to what data, AppOmni includes 
 
 * Compare tool. This lets you select a user role and:
 
-  Compare it by time. For example, compare what this role could do a week ago to what this role can do now.
+  Compare that role's access by time. For example, compare what this role could do a week ago to what this role can do now.
 
-  Compare this role to another role. For example, compare what Role A can do vs what Role B can do.
+  Compare this role to another role. For example, compare what access Role A has vs what Role B has.
 
 * Report library. Reports include:
 
-  Connected apps. What other cloud apps are (or were) connected to your monitored service during a time period you specify.
+  Connected apps. What other cloud apps are (or were) connected to a monitored service during a specified time period.
 
   Setup changes. View setup changes by type and by user.
 
-  Access reports. Lets you take a look at what any particular user did during a specified time period.
+  Access reports. View what any particular user did during a specified time period.
 
 
 ## Glossary of Key Concepts
