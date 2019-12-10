@@ -104,7 +104,7 @@ For more information, see [Policies](#policies) and [Classifications](#classific
 
 **Service Group**
 
-A service group is a container that holds multiple related AppOmni roles.In addition to containing these related roles, a service group associates these roles with the policies that will monitor the data access that these roles have.
+A service group is a container that holds multiple related AppOmni roles. In addition to containing these related roles, a service group associates these roles with the policies that will monitor the data access that these roles have.
 
 In general, roles are who AppOmni is monitoring in the broadest sense and service groups are containers that let you bucket roles and assign them to policies for monitoring. 
 
