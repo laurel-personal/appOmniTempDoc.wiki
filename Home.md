@@ -118,7 +118,7 @@ For more information, see [Service Groups](#service-groups)
 
 Monitored service users are the actual people who have logins at a given service (like a Salesforce instance) that AppOmni is monitoring. 
 
-To use AppOmni effectively, the best practice is to create AppOmni roles that use RBAC principles to represent all of your users' permissions in a succinct and representative manner within AppOmni.
+To use AppOmni effectively, the best practice is to create AppOmni roles mirroring your internal RBAC scheme. This allows you to represent all of your users' permissions in a succinct and representative manner within AppOmni.
 
 As discussed in the **Roles** definition above, this means that if you have 100 sales reps who all have the same permissions, you can represent all of them by choosing just one of them to act as the backing user that AppOmni uses for its role definition.
 
