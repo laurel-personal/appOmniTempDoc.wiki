@@ -104,17 +104,9 @@ For more information, see [Policies](#policies) and [Classifications](#classific
 
 **Service Group**
 
-A service group is a container that combines AppOmni roles and policies.
+A service group is a container that holds multiple related AppOmni roles.In addition to containing these related roles, a service group associates these roles with the policies that will monitor the data access that these roles have.
 
 In general, roles are who AppOmni is monitoring in the broadest sense and service groups are containers that let you bucket roles and assign them to policies for monitoring. 
-
-A service group includes:
-
-* One or more roles that represent users who exist in a particular monitored service (who has access to what data in that specified monitored service/SaaS application)
-
-  and
-
-* One or more policies (the data access that you told AppOmni you WANT for those types of users)
 
 Now that AppOmni knows what data access you want (specified in a policy or policies), for a specific set of users in a specific monitored service (specified in a role or roles), AppOmni can go in and take a look to see if your business intent is being met in that monitored service.
 
