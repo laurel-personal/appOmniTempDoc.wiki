@@ -58,13 +58,13 @@ In addition to monitoring what users have access to what data, AppOmni includes 
 
 **Monitored Service**
 
-A monitored service is an external SaaS application (such as Salesforce, Box, or Dropbox) that AppOmni is monitoring to make sure the right people have access to the right data. At a high level, you tell AppOmni which users should see which data, and then AppOmni goes in and inspects the actual data access in the monitored service and reports any discrepancies.	
+A monitored service is an external SaaS application (such as Salesforce, Box, or Dropbox) that AppOmni monitors to make sure the right people have access to the right data. At a high level, you tell AppOmni which users should see which data, and then AppOmni goes in and inspects the actual data access in the monitored service and reports any discrepancies.	
 
 **Role**
 
 A role is an AppOmni object that represents a group of users in a monitored service.
 
-An AppOmni role follows basic RBAC concepts, where if you have a number of users with the same permissions, you represent all of them by choosing just one of them to act as the backing user that AppOmni uses for its role definition.
+An AppOmni role follows basic RBAC concepts. For example, suppose you have a number of users who all have the same permissions. You can represent that group by choosing just one of them to act as the backing user that AppOmni uses for its role definition.
 
 How does this work?
 
