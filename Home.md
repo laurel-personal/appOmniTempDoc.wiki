@@ -98,13 +98,7 @@ Policies also come in two basic "types" -- service-specific and classification-b
 
 * Service-specific. Here, when you create the policy, you explicitly spell out the rules using the terms and configuration settings that are part of a specific SaaS application such as Salesforce or Dropbox.
 
-* Classification-based. Here, you write access rules based on AppOmni "classifications" that you have already defined.  
-
-  **About classifications.** In a nutshell, classifications are AppOmni's way of taking the details of how you define your rules for who should have access to what in various services (Salesforce, Dropbox, and so on) -- and then abstracting those rules into service-agnostic, generic user-friendly classification names such as "External User," "Internal User," and so on.
-
-  All the "heavy lifting" of translating the data exposure that you want for each service into the specific configuration settings required by each service is taken care of when you do the data mapping that is part of creating a classification.
-
-  Once that is done, when it comes time to create a policy, you simply specify a service-agnostic classification name such as "External User," and AppOmni takes care of implementing the rules for each individual service to which that policy applies.
+* Classification-based. Here, you write access rules based on AppOmni "classifications" that you have already defined. Classifications basically abstract data access rules in a way that you can use for multiple monitored services. 
 
 For more information, see [Policies](#policies) and [Classifications](#classifications).
 
