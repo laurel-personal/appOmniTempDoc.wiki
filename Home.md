@@ -27,7 +27,7 @@ Data resides in many different SaaS systems, such as Salesforce, Dropbox, Box, a
 
 Many of these systems have public-facing components, such as customer support portals and partner areas, where external users can access data. In addition, there may be many different internal use cases, where different people have different levels of internal access. For example, management may look at financials, and contractors and interns may look at other data elements.
 
-AppOmni monitors who has access to data wherever it resides, to make sure that access to that data is consistent with your intent.
+AppOmni monitors who has access to data wherever it resides, to make sure the access to that data is consistent with your intent.
 
 **How does AppOmni do that?**
 
@@ -86,7 +86,7 @@ If what's actually happening does not correspond to what you said you want in yo
 
 A policy is a set of rules that you specify to indicate the type of data access that a particular group of users should have. For example, you might specify one set of rules (Policy1) for internal users and a different set of rules (Policy2) for external users.
 
-You create these policies within AppOmni. Then AppOmni goes out and looks at your monitored service (perhaps your Salesforce instance) to see if the rules in your internal and external policies are being carried out the way you want, to regulate the data access that internal and external users actually have.
+You create these policies within AppOmni. AppOmni then evaluates the relevant monitored service(s) (perhaps your Salesforce instance) to see if the rules in your policies match the data access that internal and external users actually have.
 
 Policies come in two different flavors or "modes" -- security policies and functional policies:
 
