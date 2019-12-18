@@ -238,7 +238,7 @@ To create this sample policy:
 
    Read
 
-   Do not grant any other permissions. (For example, any users being monitored by this policy can not edit a Salesforce Account object.) 
+   Do not grant any other permissions. (For example, any users being monitored by this policy cannot edit a Salesforce Account object -- they can only read it.) 
 
 ### Create a service group
 
