@@ -377,6 +377,15 @@ Here is a basic outline of the setup tasks you need to do.
    * Run Policy Scan
    * Setup Notifications
 
+1. **Connect a monitored service**. In this example, the monitored service is your Salesforce instance. To connect this monitored service to AppOmni:
+
+   **Monitored Services** > **Add Monitored Service** > choose service type (Salesforce) > **Add**
+
+   At this point, log in to Salesforce using the integration user's credentials.
+
+   Once this is complete, your Salesforce instance is integrated with AppOmni as a monitored service.
+
+
    
    
    
