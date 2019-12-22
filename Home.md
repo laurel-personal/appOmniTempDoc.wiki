@@ -385,6 +385,19 @@ Here is a basic outline of the setup tasks you need to do.
 
    Once this is complete, your Salesforce instance is integrated with AppOmni as a monitored service.
 
+1. **Identify a role**. A role is an AppOmni object that represents a group of users in a monitored service.
+
+   An AppOmni role follows basic RBAC concepts. For example, suppose you have a number of users who all have the same permissions. You can represent that group by choosing just one of them to act as the "backing user" that AppOmni uses for its role definition. 
+
+  In this example, assume you have 100 users who share the same permissions that "Acme External User 1" has. You decide to use Acme External User 1 as the backing user, upon which you will define the corresponding AppOmni role.
+
+   To identify this role:
+
+
+
+   
+
+
 
    
    
