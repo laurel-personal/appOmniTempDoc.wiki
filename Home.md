@@ -344,7 +344,7 @@ Assume that you sign a contract with AppOmni to become a customer. AppOmni suppo
 
 Here is a basic outline of the setup tasks you need to do.
 
-> **Tip**: how to display the AppOmni menu
+> **Tip: how to display the AppOmni menu**
 
 > Hover the mouse pointer over the left hand column. When you do this, menu options appear.
 
