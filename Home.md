@@ -204,7 +204,7 @@ Add a role. A role represents users at a *specific monitored service*.
 
 To add a role that corresponds to the permissions that belong to a "backing user" in your monitored service:
 
-**Menu** > **Monitored Services** > select your monitored service > **Add Role**.
+**Monitored Services** > select your monitored service > **Add Role**.
 
 At this point, AppOmni prompts you to login to your Salesforce (or other) instance and select the Salesforce (or other) user that you want AppOmni to use as the "backing user" for the role that AppOmni will monitor. 
 
@@ -222,7 +222,7 @@ A policy is not tied to a specific monitored service -- any monitored service of
 
 To create this sample policy:
 
-1. **Menu** > **Policies** > **Add Policy** > **Create New Security Policy**
+1. **Policies** > **Add Policy** > **Create New Security Policy**
 
 1. The New Security Policy window appears. For this example:
 
@@ -262,7 +262,7 @@ This tells AppOmni to take a look at the data access that the users represented 
 
 To create a service group:
 
-1. **Menu** > **Service Groups** > **Add Service Group** > specify the name of the service group (in this example *AcmeExternalAccess*). The *AcmeExternalAccess* service group appears in the list of service groups.
+1. **Service Groups** > **Add Service Group** > specify the name of the service group (in this example *AcmeExternalAccess*). The *AcmeExternalAccess* service group appears in the list of service groups.
 
 1. Start by adding a role. Select **AcmeExternalAccess** and click **Add Role**.
    
@@ -286,7 +286,7 @@ AppOmni automatically uses your role, policy, and service group definitions to s
 
 Start by taking a look at the dashboard:
 
-**Menu** > **Dashboard**
+**Dashboard**
 
 The dashboard shows a line graph that visually represents how many issues each policy had at any given point in time. A "spike" in the graph means that a policy's issues increased dramatically at the specified time.
 
@@ -312,7 +312,7 @@ There may be times when you need to examine the actual data elements that a user
 
 To do this, you can use the AppOmni **Access Explorer**, which lets you examine a service's exposed data from a specific user's point of view.
 
-1. **Menu** > **Access Explorer** 
+1. **Access Explorer** 
 
 1. The top level Access Explorer page appears. For this example, set the following values from the drop down menus:
 
