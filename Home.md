@@ -366,6 +366,17 @@ Here is a basic outline of the setup tasks you need to do.
 
    AppOmni Service Account - Unlimited Edition
 
+1. Using the login information that you got during the kickoff meeting with AppOmni support, **log in to the AppOmni web interface**.
+
+   When you first log in, you will see a status bar at the top of the screen, outlining the next steps in the setup process. These steps are:
+
+   * Connect Monitored Service
+   * Identify Role
+   * Run Access Explorer Scan
+   * Create Policy
+   * Run Policy Scan
+   * Setup Notifications
+
    
    
    
