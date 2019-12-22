@@ -188,7 +188,9 @@ The basic steps to integrate your SaaS system (in this example, your Salesforce 
 
    To do this via the AppOmni web interface:
 
-   **Menu** (3 horizontal lines) > **Monitored Services** > **Add Monitored Service** > choose service type (Salesforce) > **Add**
+   Display the AppOmni menu by hovering the mouse pointer over the left hand column. When you do this, menu options appear.
+  
+   **Monitored Services** > **Add Monitored Service** > choose service type (Salesforce) > **Add**
 
    At this point, log in to Salesforce using the integration user's credentials.
 
