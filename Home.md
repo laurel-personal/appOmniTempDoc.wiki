@@ -389,7 +389,7 @@ Here is a basic outline of the setup tasks you need to do.
 
    An AppOmni role follows basic RBAC concepts. For example, suppose you have a number of users who all have the same permissions. You can represent that group by choosing just one of them to act as the "backing user" that AppOmni uses for its role definition. 
 
-  In this example, assume you have 100 users who share the same permissions that "Acme External User 1" has. You decide to use Acme External User 1 as the backing user, upon which you will define the corresponding AppOmni role.
+   In this example, assume that a Salesforce user called "Acme External User 1" is the backing user that you will use to create an AppOmni role of the same name.
 
    To identify this role:
 
