@@ -336,9 +336,29 @@ To do this, you can use the AppOmni **Access Explorer**, which lets you examine 
 
 # Setup
 
-* Preparing for Setup
+This section describes how a customer gets started using AppOmni. This example assumes that the customer is using Salesforce, but the principles apply to other SaaS applications as well.
 
-* Setup Day
+Beginning steps:
+
+Assume that you sign a contract with AppOmni to become a customer. AppOmni support then reaches out to you and sets up a kickoff implementation meeting to discuss setup details, and to give you various login credentials and URLs. 
+
+Here is a basic outline of the setup tasks you need to do.
+
+**Setup tasks:**
+
+1. Seeing as this example uses Salesforce, you first need to decide whether you want to install the AppOmni package into your sandbox environment or your production environment.
+
+   Depending on what you decide, use one of the following URLs to install the AppOmni package into Salesforce:
+
+   ```
+   https://appomni.com/salesforcetestpackage (sandbox)
+   https://appomni.com/salesforcepackage (production)
+   ```
+   
+   
+
+
+
 
 # Policies
 
