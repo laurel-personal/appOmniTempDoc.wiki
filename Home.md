@@ -338,22 +338,35 @@ To do this, you can use the AppOmni **Access Explorer**, which lets you examine 
 
 This section describes how a customer gets started using AppOmni. This example assumes that the customer is using Salesforce, but the principles apply to other SaaS applications as well.
 
-Beginning steps:
+**Beginning steps**:
 
 Assume that you sign a contract with AppOmni to become a customer. AppOmni support then reaches out to you and sets up a kickoff implementation meeting to discuss setup details, and to give you various login credentials and URLs. 
 
 Here is a basic outline of the setup tasks you need to do.
 
-**Setup tasks:**
+> **Tip**: how to display the AppOmni menu
 
-1. Seeing as this example uses Salesforce, you first need to decide whether you want to install the AppOmni package into your sandbox environment or your production environment.
+> Hover the mouse pointer over the left hand column. When you do this, menu options appear.
 
-   Depending on what you decide, use one of the following URLs to install the AppOmni package into Salesforce:
+**Setup tasks**:
+
+1. Seeing as this example uses Salesforce, you first need to decide whether you want to install the AppOmni package into your Salesforce sandbox environment or your Salesforce production environment.
+
+   Depending on what you decide, use one of the following URLs to **install the AppOmni package into Salesforce**:
 
    ```
    https://appomni.com/salesforcetestpackage (sandbox)
    https://appomni.com/salesforcepackage (production)
    ```
+   These URSs prompt you to log into your Salesforce instance and install the AppOmni package.
+
+1. While you are still logged in to Salesforce, **create a dedicated AppOmni "integration user,"** which you will need later on in the setup process. This user serves as a programmatic link between your Salesforce instance and AppOmni. 
+
+   Grant this user the permissions that are defined in the following permission set, which comes with the AppOmni for Salesforce package that you just installed:
+
+   AppOmni Service Account - Unlimited Edition
+
+   
    
    
 
