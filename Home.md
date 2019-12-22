@@ -393,6 +393,10 @@ Here is a basic outline of the setup tasks you need to do.
 
    To identify this role:
 
+   **Monitored Services** > select your monitored service > **Add Role**.
+
+   At this point, AppOmni prompts you to login to your Salesforce (or other) instance and select the Salesforce (or other) user that you want AppOmni to use as the "backing user" for the role that AppOmni will monitor. 
+
 
 
    
