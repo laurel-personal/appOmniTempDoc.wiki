@@ -409,7 +409,7 @@ Here is a basic outline of the setup tasks you need to do.
 
    **Role** = <the role whose access you want to examine, in this example, Acme External User>
 
-   **RoleService** = <your Salesforce instance>
+   **Service** = your Salesforce instance
 
    Click **Scan Now**.
 
