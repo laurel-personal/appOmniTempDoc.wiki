@@ -421,7 +421,22 @@ Here is a basic outline of the setup tasks you need to do.
 
 1. **Create policy." Now that you know what a certain type of user (in AppOmni terms, a role) has access to right now, you can create an AppOmni policy that specifies what access YOU want that user to have.
 
-   To create a policy:
+   To create a policy (following this example):
+
+   **Policies** > **Add Policy** > **Create New Security Policy**
+
+   The New Security Policy window appears. For this example:
+
+   Name = ExternalUserPolicy
+
+   Type = Service
+
+   Mode = Whitelist
+
+   Service = Salesforce
+
+   Select **Save & Configure**.
+
 
    
 
