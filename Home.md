@@ -346,7 +346,7 @@ Here is a basic outline of the setup tasks you need to do.
 
 > **Tip: how to display the AppOmni menu**
 
-> Hover the mouse pointer over the left hand column. When you do this, menu options appear.
+> Once you are logged into the AppOmni web interface, hover the mouse pointer over the left hand column. When you do this, menu options appear.
 
 **Setup tasks**:
 
