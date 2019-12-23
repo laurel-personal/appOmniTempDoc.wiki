@@ -397,9 +397,9 @@ Here is a basic outline of the setup tasks you need to do.
 
    At this point, AppOmni prompts you to login to your Salesforce instance as the Acme External User 1 user that you want AppOmni to use as the backing user for the role that AppOmni will monitor.
 
-1. **Run Access Explorer scan." In this step you take the role you just created (Acme External User 1), and find out exactly what that role can do in your monitored service (your Salesforce instance).
+1. **Run Access Explorer scan.** In this step you take the role you just created (Acme External User 1), and find out exactly what that role can do in your monitored service (your Salesforce instance).
 
-  To do this:
+   To do this:
 
    Click **Access Explorer**. 
 
@@ -407,13 +407,13 @@ Here is a basic outline of the setup tasks you need to do.
 
    **Service type** = Salesforce
    
-   **Service** = <the name of your Salesforce instance>
+   **Service** = = <the name of your Salesforce instance>
 
    **Role** = <the role whose access you want to examine, in this example, Acme External User 1>
 
    Click **Scan Now**.
 
-AppOmni displays the results of the scan. Because we are using a Salesforce monitored service, click the **Objects** column to see what objects this role has access to. 
+   AppOmni displays the results of the scan. Because we are using a Salesforce monitored service, click the **Objects** column to see what objects this role has access to. 
 
    
    **Select Scan** = Select the most recent scan
