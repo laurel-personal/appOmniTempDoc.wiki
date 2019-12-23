@@ -427,13 +427,13 @@ Here is a basic outline of the setup tasks you need to do.
 
    The New Security Policy window appears. For this example:
 
-   Name = ExternalUserPolicy
+   **Name** = ExternalUserPolicy
 
-   Type = Service
+   **Type** = Service
 
-   Mode = Whitelist
+   **Mode** = Whitelist
 
-   Service = Salesforce
+   **Service** = Salesforce
 
    Select **Save & Configure**.
 
