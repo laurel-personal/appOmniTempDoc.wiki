@@ -350,7 +350,7 @@ Here is a basic outline of the setup tasks you need to do.
 
 **Setup tasks**:
 
-1. Seeing as this example uses Salesforce, you first need to decide whether you want to install the AppOmni package into your Salesforce sandbox environment or your Salesforce production environment.
+1. Seeing as this example uses Salesforce, you first need to decide whether you want to install the AppOmni package into your Salesforce sandbox environment or into your Salesforce production environment.
 
    Depending on what you decide, use one of the following URLs to **install the AppOmni package into Salesforce**:
 
