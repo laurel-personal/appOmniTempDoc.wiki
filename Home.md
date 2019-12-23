@@ -417,7 +417,7 @@ Here is a basic outline of the setup tasks you need to do.
 
    In the **Target Object** column, find the **Account** object. Click the integer that appears in the **# of Accessible Records" field for the **Account** object.
 
-   This displays the actual names of the Salesforce objects that this user can (in this example) edit. Taking a look at each object can help you determine whether an external user should or should not have edit permissions, and you can adjust your Salesforce configuration and/or your AppOmni policies accordingly.
+   This displays the actual names of the Salesforce objects that this user can access. Taking a look at each object can help you determine whether an external user should or should not have these permissions, and you can adjust your Salesforce configuration and/or your AppOmni policies (which we will get to in the next step) accordingly.
 
  
 
