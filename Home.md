@@ -437,7 +437,7 @@ Here is a basic outline of the setup tasks you need to do.
 
    Select **Save & Configure**.
 
-
+1. **Run policy scan**. Having created the **ExternalUserPolicy** policy, which defines the data access that you want external users to have...
    
 
  
