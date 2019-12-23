@@ -395,7 +395,38 @@ Here is a basic outline of the setup tasks you need to do.
 
    **Monitored Services** > select your monitored service - in this case your Salesforce instance > **Add Role**.
 
-   At this point, AppOmni prompts you to login to your Salesforce instance as the Salesforce Acme External User 1 user that you want AppOmni to use as the backing user for the role that AppOmni will monitor. 
+   At this point, AppOmni prompts you to login to your Salesforce instance as the Acme External User 1 user that you want AppOmni to use as the backing user for the role that AppOmni will monitor.
+
+1. **Run Access Explorer scan." In this step you take the role you just created (Acme External User 1), and find out exactly what that role can do in your monitored service (your Salesforce instance).
+
+  To do this:
+
+   Click **Access Explorer**. 
+
+   The top level Access Explorer page appears. For this example, set the following values from the drop down menus:
+
+   **Service type** = Salesforce
+   
+   **Service** = <the name of your Salesforce instance>
+
+   **Role** = <the role whose access you want to examine, in this example, Acme External User 1>
+
+   Click **Scan Now**.
+
+AppOmni displays the results of the scan. Because we are using a Salesforce monitored service, click the **Objects** column to see what objects this role has access to. 
+
+   
+   **Select Scan** = Select the most recent scan
+
+   Click **Explore**. 
+
+1. The Access Explorer scan results page appears. Click the **Objects** column header to display the Salesforce objects that a user with the *AcmeExternalUser* role has.
+
+1. In the **Target Object** column, find the **Account** object. Click the integer that appears in the **# of Accessible Records" field for the **Account** object.
+
+   This displays the actual names of the Salesforce objects that this user can (in this example) edit. Taking a look at each object can help you determine whether an external user should or should not have edit permissions, and you can adjust your Salesforce configuration and/or your AppOmni policies accordingly.
+
+ 
 
 
 
