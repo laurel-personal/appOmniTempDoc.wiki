@@ -419,7 +419,7 @@ Here is a basic outline of the setup tasks you need to do.
 
    This displays the actual names of the Salesforce objects that this user can access. Taking a look at each object can help you determine whether an external user should or should not have these permissions, and you can adjust your Salesforce configuration and/or your AppOmni policies (which we will get to in the next step) accordingly.
 
-1. **Create policy." Now that you know what a certain type of user (in AppOmni terms, a role) has access to right now, you can create an AppOmni policy that specifies what access YOU want that user to have.
+1. **Create policy.** Now that you know what a certain type of user (in AppOmni terms, a role) has access to right now, you can create an AppOmni policy that specifies what access YOU want that user to have.
 
    To create a policy (following this example):
 
