@@ -358,7 +358,7 @@ Here is a basic outline of the setup tasks you need to do.
    https://appomni.com/salesforcetestpackage (sandbox)
    https://appomni.com/salesforcepackage (production)
    ```
-   These URSs prompt you to log into your Salesforce instance and install the AppOmni package.
+   These URLs prompt you to log into your Salesforce instance and install the AppOmni package.
 
 1. While you are still logged in to Salesforce, **create a dedicated AppOmni "integration user,"** which you will need later on in the setup process. This user serves as a programmatic link between your Salesforce instance and AppOmni. 
 
@@ -407,7 +407,7 @@ Here is a basic outline of the setup tasks you need to do.
 
    **Service type** = Salesforce
 
-   **Role** = <the role whose access you want to examine, in this example, Acme External User>
+   **Role** = the role whose access you want to examine, in this example, Acme External User 1
 
    **Service** = your Salesforce instance
 
@@ -415,14 +415,7 @@ Here is a basic outline of the setup tasks you need to do.
 
    AppOmni displays the results of the scan. Because we are using a Salesforce monitored service, click the **Objects** column to see what objects this role has access to. 
 
-   
-   **Select Scan** = Select the most recent scan
-
-   Click **Explore**. 
-
-1. The Access Explorer scan results page appears. Click the **Objects** column header to display the Salesforce objects that a user with the *AcmeExternalUser* role has.
-
-1. In the **Target Object** column, find the **Account** object. Click the integer that appears in the **# of Accessible Records" field for the **Account** object.
+   In the **Target Object** column, find the **Account** object. Click the integer that appears in the **# of Accessible Records" field for the **Account** object.
 
    This displays the actual names of the Salesforce objects that this user can (in this example) edit. Taking a look at each object can help you determine whether an external user should or should not have edit permissions, and you can adjust your Salesforce configuration and/or your AppOmni policies accordingly.
 
