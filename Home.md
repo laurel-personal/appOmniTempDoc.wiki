@@ -407,7 +407,7 @@ Here is a basic outline of the setup tasks you need to do.
 
    **Service type** = Salesforce
    
-   **Service** = = <the name of your Salesforce instance>
+   **Service** = <the name of your Salesforce instance>
 
    **Role** = <the role whose access you want to examine, in this example, Acme External User 1>
 
