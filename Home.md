@@ -406,10 +406,16 @@ Here is a basic outline of the setup tasks you need to do.
    The top level Access Explorer page appears. For this example, set the following values from the drop down menus:
 
    **Service type** = Salesforce
-   
-   **Service** = <the name of your Salesforce instance>
 
    **Role** = <the role whose access you want to examine, in this example, Acme External User 1>
+
+   **Service** = <your Salesforce instance>
+
+   **Role** = <the role whose access you want to examine, in this example, Acme External User 1>
+
+   **AService** = <the name of your Salesforce instance>
+
+   **Service** = <the name of your instance>
 
    Click **Scan Now**.
 
