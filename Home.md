@@ -387,17 +387,17 @@ Here is a basic outline of the setup tasks you need to do.
 
 1. **Identify a role**. A role is an AppOmni object that represents a group of users in a monitored service.
 
-   An AppOmni role follows basic RBAC concepts. For example, suppose you have a number of users who all have the same permissions. You can represent that group by choosing just one of them to act as the "backing user" that AppOmni uses for its role definition. 
+   An AppOmni role follows basic RBAC concepts. For example, if you have a number of users who all have the same permissions, you can represent that group by choosing just one of them to act as the "backing user" that AppOmni uses for its role definition. 
 
-   In this example, assume that a Salesforce user called "Acme External User 1" is the backing user that you will use to create an AppOmni role of the same name.
+   In this example, assume that a Salesforce user called *Acme External User 1* is the backing user that you will use to create an AppOmni role of the same name.
 
    To identify this role:
 
    **Monitored Services** > select your monitored service - in this case your Salesforce instance > **Add Role**.
 
-   At this point, AppOmni prompts you to login to your Salesforce instance as the Acme External User 1 user that you want AppOmni to use as the backing user for the role that AppOmni will monitor.
+   At this point, AppOmni prompts you to login to your Salesforce instance as the backing user (*Acme External User 1*) that AppOmni will use to monitor your Salesforce instance.
 
-1. **Run Access Explorer scan.** In this step you take the role you just created (Acme External User 1), and find out exactly what that role can do in your monitored service (your Salesforce instance).
+1. **Run Access Explorer scan.** In this step you take the role you just created (*Acme External User 1*), and find out exactly what that role can do in your monitored service (your Salesforce instance).
 
    To do this:
 
@@ -407,17 +407,17 @@ Here is a basic outline of the setup tasks you need to do.
 
    **Service type** = Salesforce
 
-   **Role** = the role whose access you want to examine, in this example, Acme External User 1
+   **Role** = the role whose access you want to examine, in this example, *Acme External User 1*
 
    **Service** = your Salesforce instance
 
    Click **Scan Now**.
 
-   AppOmni displays the results of the scan. Because we are using a Salesforce monitored service, click the **Objects** column to see what objects this role has access to. 
+   AppOmni displays the results of the scan. Because you are using a Salesforce monitored service, click the **Objects** column to see what objects this role has access to. 
 
-   In the **Target Object** column, find the **Account** object. Click the integer that appears in the **# of Accessible Records" field for the **Account** object.
+   For example, in the **Target Object** column, you might want to look at the **Account** object to see what users with this role can do with accounts. Click the integer that appears in the **# of Accessible Records** field for the **Account** object.
 
-   This displays the actual names of the Salesforce objects that this user can access. Taking a look at each object can help you determine whether an external user should or should not have these permissions, and you can adjust your Salesforce configuration and/or your AppOmni policies (which we will get to in the next step) accordingly.
+   This displays the actual names of the Salesforce accounts that these users can access. Taking a look at each object can help you determine whether (in this example) external users should or should not have these permissions, and you can adjust your Salesforce configuration and/or your AppOmni policies (which we will get to in the next step) accordingly.
 
 1. **Create policy.** Now that you know what a certain type of user (in AppOmni terms, a role) has access to right now, you can create an AppOmni policy that specifies what access YOU want that user to have.
 
