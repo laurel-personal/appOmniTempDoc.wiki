@@ -222,7 +222,7 @@ A policy is not tied to a specific monitored service -- any monitored service of
 
 To create this sample policy:
 
-1. **Policies** > **Add Policy** > **Create New Security Policy**
+1. **Policies** > **Add Policy** > **New Security Policy**
 
 1. The New Security Policy window appears. For this example:
 
@@ -423,9 +423,9 @@ Here is a basic outline of the setup tasks you need to do.
 
    To create a policy (following this example):
 
-   **Policies** > **Add Policy** > **Create New Security Policy**
+   **Policies** > **Add Policy** > **New Security Policy**
 
-   The New Security Policy window appears. For this example:
+   The New Security Policy window appears. For this example, use these values:
 
    **Name** = ExternalUserPolicy
 
@@ -433,11 +433,13 @@ Here is a basic outline of the setup tasks you need to do.
 
    **Mode** = Whitelist
 
-   **Service** = Salesforce
+   **Service Type** = Salesforce
 
    Select **Save & Configure**.
 
-1. **Run policy scan**. Having created the **ExternalUserPolicy** policy, which defines the data access that you want external users to have...
+   For this Salesforce-specific example, set whatever permissions you want this policy to have for various Salesforce target objects.
+
+1. **Run policy scan**. Having created the **ExternalUserPolicy** policy in the previous step, you can now tell AppOmni to scan your system and report on the extent to which the rules in this policy are being carried out.
    
 
  
