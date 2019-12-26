@@ -439,7 +439,17 @@ Here is a basic outline of the setup tasks you need to do.
 
    For this Salesforce-specific example, **set whatever rules you want this policy to have to govern access** to various Salesforce target objects.
 
+1. QUESTION -- as I asked in Slack -- do we need a section on creating a service group (or making sure you have one associated with this policy -- ? ) -- otherwise, when you try to do a scan, it will fail.
+
 1. **Run policy scan**. Having created the **ExternalUserPolicy** policy in the previous step, you can now tell AppOmni to scan your system and report on the extent to which the rules in this policy are being carried out.
+
+   Assuming you have created a service group that associates this policy with a set of related roles:
+  
+   **Policies** > select a policy > **Scan**
+
+   To the right of the **Policy Summary** heading, AppOmni displays an **Open Issues** integer that shows you the places where this policy's objectives are not being met.
+
+   Click the **<some-integer> Open Issues ** button to display specific target object information that tells you what roles have access to information that you don't want them to have, and what Salesforce-specific actions you can to to correct this.
    
 
  
