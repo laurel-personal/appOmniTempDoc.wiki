@@ -449,7 +449,7 @@ Here is a basic outline of the setup tasks you need to do.
 
    To the right of the **Policy Summary** heading, AppOmni displays an **Open Issues** integer that shows you the places where this policy's objectives are not being met, with regard to the roles specified in the service policy.
 
-   Click the **<some-integer> Open Issues** button to display specific target object information that tells you what roles have access to information that you don't want them to have, and what Salesforce-specific actions you can to to correct this.
+   Click the **some-integer Open Issues** button to display specific target object information that tells you what roles have access to information that you don't want them to have, and what Salesforce-specific actions you can to to correct this.
    
 
  
