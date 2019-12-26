@@ -441,9 +441,9 @@ Here is a basic outline of the setup tasks you need to do.
 
 1. QUESTION -- as I asked in Slack -- do we need a section on creating a service group (or making sure you have one associated with this policy -- ? ) -- otherwise, when you try to do a scan, it will fail.
 
-1. **Run policy scan**. Having created the **ExternalUserPolicy** policy in the previous step, you can now tell AppOmni to scan your system and report on the extent to which the rules in this policy are being carried out.
+1. **Run policy scan**. Having created the **ExternalUserPolicy** policy in a previous step, you can now tell AppOmni to scan your system and report on the extent to which the rules in this policy are being carried out.
 
-   Assuming you have created a service group that associates this policy with a set of related roles:
+   To do this, and assuming you have created a service group that associates this policy with a set of related roles:
   
    **Policies** > select a policy > **Scan**
 
