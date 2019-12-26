@@ -437,7 +437,7 @@ Here is a basic outline of the setup tasks you need to do.
 
    Select **Save & Configure**.
 
-   For this Salesforce-specific example, set whatever rules you want this policy to have to govern access to various Salesforce target objects.
+   For this Salesforce-specific example, **set whatever rules you want this policy to have to govern access** to various Salesforce target objects.
 
 1. **Run policy scan**. Having created the **ExternalUserPolicy** policy in the previous step, you can now tell AppOmni to scan your system and report on the extent to which the rules in this policy are being carried out.
    
