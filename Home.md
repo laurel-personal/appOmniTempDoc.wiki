@@ -374,6 +374,7 @@ Here is a basic outline of the setup tasks you need to do.
    * Identify Role
    * Run Access Explorer Scan
    * Create Policy
+   * Create Service Group
    * Run Policy Scan
    * Setup Notifications
 
