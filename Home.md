@@ -414,7 +414,7 @@ Here is a basic outline of the setup tasks you need to do.
 
    Click **Scan Now**.
 
-   AppOmni displays the results of the scan. Because you are using a Salesforce monitored service, click the **Objects** column to see what objects this role has access to. 
+   AppOmni displays the results of the scan. Because you are using a Salesforce monitored service, click the **Objects** tab to see what objects this role has access to. 
 
    For example, in the **Target Object** column, you might want to look at the **Account** object to see what users with this role can do with accounts. Click the integer that appears in the **# of Accessible Records** field for the **Account** object.
 
