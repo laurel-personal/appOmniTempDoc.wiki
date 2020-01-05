@@ -326,7 +326,7 @@ To do this, you can use the AppOmni **Access Explorer**, which lets you examine 
 
    Click **Explore**. 
 
-1. The Access Explorer scan results page appears. Click the **Objects** column header to display the Salesforce objects that a user with the *AcmeExternalUser* role has.
+1. The Access Explorer scan results page appears. Click the **Objects** tab to display the Salesforce objects that a user with the *AcmeExternalUser* role has.
 
 1. In the **Target Object** column, find the **Account** object. Click the integer that appears in the **# of Accessible Records" field for the **Account** object.
 
