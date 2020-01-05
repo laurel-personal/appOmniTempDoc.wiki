@@ -440,7 +440,37 @@ Here is a basic outline of the setup tasks you need to do.
 
    For this Salesforce-specific example, **set whatever rules you want this policy to have to govern access** to various Salesforce target objects.
 
-1. QUESTION -- as I asked in Slack -- do we need a section on creating a service group (or making sure you have one associated with this policy -- ? ) -- otherwise, when you try to do a scan, it will fail.
+1. **Create service group.** A service group binds a role (or roles) to a policy (or policies). This tells AppOmni to apply the given policy (or policies) to the specified role (or roles) when it scans the data access at a monitored service.
+
+   In this example, create an *AcmeExternalAccess* service group that binds the following role to the following policy:
+
+   Role = *Acme External User 1*
+
+   Policy = *External User Policy*
+
+   To do this:
+
+   **Service Groups** > **Add Service Group** > **AcmeExternalAccess** 
+
+1. Start by adding a role. Select **Acme ExternalAccess** and click **Add Role**.
+   
+   For this example, set the following values for this role:
+
+   **Service type** = Salesforce
+   
+   **Service** = AcmeSalesforceInstance
+   
+   **Add existing role** = Yes
+   
+   From the **role drop down list**, select AcmeExternalUser.
+
+1. Now add a policy. From the **AcmeExternalAccess** page, select **Add Policy**.
+
+   From the drop down list, select the policy you want. In this example, select *ExternalUserPolicy*.
+
+
+
+
 
 1. **Run policy scan**. Having created the **ExternalUserPolicy** policy in a previous step, you can now tell AppOmni to scan your system and report on the extent to which the rules in this policy are being carried out for the relevant roles.
 
