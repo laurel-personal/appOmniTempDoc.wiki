@@ -481,9 +481,9 @@ Here is a basic outline of the setup tasks you need to do.
   
    **Policies** > select ExternalUserPolicy > **Scan**
 
-   AppOmni displays the results of the scan in the **Policy Summary** section. To the right of the **Policy Summary** heading, take a look at the **Open Issues** button. The integer displayed in this button shows you how many times this policy's objectives are not being met, with regard to what the AcmeExternalUser1 role in the AcmeExternalAccess service group can currently do.
+   AppOmni displays the results of the scan in the **Policy Summary** section. To the right of the **Policy Summary** heading, take a look at the **Open Issues** button. The integer displayed in this button shows you how many times this policy's objectives are not being met, with regard to what the *AcmeExternalUser1* role in the *AcmeExternalAccess* service group can currently do.
 
-   Click the **Open Issues** button to display information about the specific Salesforce objects that the AcmeExternalUser1 role has undesired access to. You can then take Salesforce-specific actions to correct this.
+   Click the **Open Issues** button to display information about the specific Salesforce objects that the *AcmeExternalUser1* role has undesired access to. You can then take Salesforce-specific actions to correct this.
 
 1. **Setup notifications.** Having observed AppOmni's power to compare your desired data access to what's actually happening with your users (via an AppOmni policy scan), you may want to get alerted on any access changes that a future AppOmni scan may discover.
 
