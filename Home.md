@@ -390,15 +390,15 @@ Here is a basic outline of the setup tasks you need to do.
 
    An AppOmni role follows basic RBAC concepts. For example, if you have a number of users who all have the same permissions, you can represent that group by choosing just one of them to act as the "backing user" that AppOmni uses for its role definition. 
 
-   In this example, assume that a Salesforce user called *Acme External User 1* is the backing user that you will use to create an AppOmni role of the same name.
+   In this example, assume that a Salesforce user called *AcmeExternalUser1* is the backing user that you will use to create an AppOmni role of the same name.
 
    To identify this role:
 
    **Monitored Services** > select your monitored service - in this case your Salesforce instance > **Add Role**.
 
-   At this point, AppOmni prompts you to login to your Salesforce instance as the backing user (*Acme External User 1*) that AppOmni will use to monitor your Salesforce instance.
+   At this point, AppOmni prompts you to login to your Salesforce instance as the backing user (*AcmeExternalUser1*) that AppOmni will use to monitor your Salesforce instance.
 
-1. **Run Access Explorer scan.** In this step you take the role you just created (*Acme External User 1*), and find out exactly what that role can do in your monitored service (your Salesforce instance).
+1. **Run Access Explorer scan.** In this step you take the role you just created (*AcmeExternalUser1*), and find out exactly what that role can do in your monitored service (your Salesforce instance).
 
    To do this:
 
@@ -410,7 +410,7 @@ Here is a basic outline of the setup tasks you need to do.
 
    **Service** = your Salesforce instance
 
-   **Role** = the role whose access you want to examine, in this example, *Acme External User 1*
+   **Role** = the role whose access you want to examine, in this example, *AcmeExternalUser1*
 
    Click **Scan Now**.
 
@@ -444,15 +444,15 @@ Here is a basic outline of the setup tasks you need to do.
 
    In this example, create an *AcmeExternalAccess* service group that binds the following role to the following policy:
 
-   Role = *Acme External User 1*
+   Role = *AcmeExternalUser1*
 
-   Policy = *External User Policy*
+   Policy = *ExternalUserPolicy*
 
    > To do this, first create the service group:
 
    **Service Groups** > **Add Service Group** > set name to AcmeExternalAccess > **Create**
 
-   Now add the *Acme External User 1* role to the newly created service group:
+   > Now add the *AcmeExternalUser1* role to the newly created service group:
 
    **Service Groups** > select the AcmeExternalAccess service group > **Add Role**
    
@@ -464,11 +464,11 @@ Here is a basic outline of the setup tasks you need to do.
    
    **Add existing role** = Yes
    
-   From the **role drop down list**, select Acme External User 1.
+   From the **role drop down list**, select AcmeExternalUser1.
 
    **Add to Service Group**
 
-   Now add a policy. From the **AcmeExternalAccess** page, select **Add Policy**.
+   > Now add a policy. From the **AcmeExternalAccess** page, select **Add Policy**.
 
    From the drop down list, select the policy you want. In this example, select *ExternalUserPolicy*.
 
