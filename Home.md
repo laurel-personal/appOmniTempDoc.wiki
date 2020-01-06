@@ -472,7 +472,7 @@ Here is a basic outline of the setup tasks you need to do.
 
    **Service Groups** > select the AcmeExternalAccess service group > **Add Policy**
 
-   From the drop down list, select the policy you want. In this example, select *ExternalUserPolicy*.
+   From the **policy drop down list**, select ExternalUserPolicy.
 
 
 1. **Run policy scan**. Having created the **ExternalUserPolicy** policy in a previous step, and attached it to a service group, you can now tell AppOmni to scan your system and report on the extent to which the rules in this policy are being carried out for the relevant roles in the service group.
