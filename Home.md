@@ -479,7 +479,7 @@ Here is a basic outline of the setup tasks you need to do.
 
    To do this:
   
-   **Policies** > select a policy > **Scan**
+   **Policies** > select a ExternalUserPolicy > **Scan**
 
    To the right of the **Policy Summary** heading, AppOmni displays an **Open Issues** integer that shows you the places where this policy's objectives are not being met, with regard to the roles specified in the service policy.
 
