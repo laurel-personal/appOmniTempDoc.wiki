@@ -448,11 +448,13 @@ Here is a basic outline of the setup tasks you need to do.
 
    Policy = *External User Policy*
 
-    To do this:
+   To do this, first create the service group:
 
    **Service Groups** > **Add Service Group** > set name to AcmeExternalAccess > **Create**
 
-   Start by adding a role. Select **AcmeExternalAccess** and click **Add Role**.
+   Now add the *Acme External User 1* role to the newly created service group:
+
+   **Service Groups** > select the AcmeExternalAccess service group > **Add Role**
    
    For this example, set the following values for this role:
 
@@ -463,6 +465,8 @@ Here is a basic outline of the setup tasks you need to do.
    **Add existing role** = Yes
    
    From the **role drop down list**, select Acme External User 1.
+
+   **Add to Service Group""
 
    Now add a policy. From the **AcmeExternalAccess** page, select **Add Policy**.
 
