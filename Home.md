@@ -468,7 +468,9 @@ Here is a basic outline of the setup tasks you need to do.
 
    **Add to Service Group**
 
-   > Now add a policy. From the **AcmeExternalAccess** page, select **Add Policy**.
+   > Now add the *ExternalUserPolicy* to the *AcmeExternalAccess* service group:
+
+   **Service Groups** > select the AcmeExternalAccess service group > **Add Policy**
 
    From the drop down list, select the policy you want. In this example, select *ExternalUserPolicy*.
 
