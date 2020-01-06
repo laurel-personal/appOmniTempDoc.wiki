@@ -416,7 +416,7 @@ Here is a basic outline of the setup tasks you need to do.
 
    AppOmni displays the results of the scan. Because you are using a Salesforce monitored service, click the **Objects** tab to see what objects this role has access to. 
 
-   For example, in the **Target Object** column, you might want to look at the **Account** object to see what users with this role can do with accounts. Click the integer that appears in the **# of Accessible Records** field for the **Account** object.
+   For example, in the **Target Object** column, you might want to look at the **Account** row to see what users with this role can do with account objectss. Click the integer that appears in the **# of Accessible Records** field in the **Account** row.
 
    This displays the actual names of the Salesforce accounts that these users can access. Taking a look at each object can help you determine whether (in this example) external users should or should not have these permissions, and you can adjust your Salesforce configuration and/or your AppOmni policies (which we will get to in the next step) accordingly.
 
