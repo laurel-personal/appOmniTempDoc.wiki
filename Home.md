@@ -450,7 +450,7 @@ Here is a basic outline of the setup tasks you need to do.
 
     To do this:
 
-   **Service Groups** > **Add Service Group** > **AcmeExternalAccess** 
+   **Service Groups** > **Add Service Group** > set name to AcmeExternalAccess 
 
    Start by adding a role. Select **AcmeExternalAccess** and click **Add Role**.
    
