@@ -507,7 +507,7 @@ Here is a basic outline of the setup tasks you need to do.
 
       **Additional recipients** = type in the email addresses of any other people you want to be copied on the notification emails.
 
-  **Save**
+   **Save**
 
   
 
