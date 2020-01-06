@@ -489,7 +489,27 @@ Here is a basic outline of the setup tasks you need to do.
 
    To do this, set up notifications for each policy that you want to monitor:
 
-   **Policies** > select policy > **Policy Summary** > **Notifications** > **Alert** > click **Setup**
+   **Policies** > select policy > Policy Summary > Notifications > Alert > **Setup**
+
+   For this example, use the following values:
+
+   **Enabled** = Yes
+
+   **Notify method** = Email
+
+   **Notify me** = Periodically
+
+   **Frequency** = Weekly
+
+   **Recipients**
+
+      **Primary recipients** = use the drop down list to select users who are already registered in your AppOmni instance (**User Management** > **Users**)
+
+      **Additional recipients** = type in the email addresses of any other people you want to be copied on the notification emails.
+
+  **Save**
+
+  
 
 
    
