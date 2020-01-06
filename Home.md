@@ -448,7 +448,7 @@ Here is a basic outline of the setup tasks you need to do.
 
    Policy = *External User Policy*
 
-   To do this, first create the service group:
+   > To do this, first create the service group:
 
    **Service Groups** > **Add Service Group** > set name to AcmeExternalAccess > **Create**
 
