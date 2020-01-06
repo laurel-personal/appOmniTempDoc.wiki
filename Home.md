@@ -452,7 +452,7 @@ Here is a basic outline of the setup tasks you need to do.
 
    **Service Groups** > **Add Service Group** > set name to AcmeExternalAccess > **Create**
 
-   > Now add the *AcmeExternalUser1* role to the newly created service group:
+   > Add the *AcmeExternalUser1* role to the newly created service group:
 
    **Service Groups** > select the AcmeExternalAccess service group > **Add Role**
    
@@ -468,14 +468,14 @@ Here is a basic outline of the setup tasks you need to do.
 
    **Add to Service Group**
 
-   > Now add the *ExternalUserPolicy* to the *AcmeExternalAccess* service group:
+   > Add the *ExternalUserPolicy* to the *AcmeExternalAccess* service group:
 
    **Service Groups** > select the AcmeExternalAccess service group > **Add Policy**
 
    From the **policy drop down list**, select ExternalUserPolicy.
 
 
-1. **Run policy scan**. Having created the **ExternalUserPolicy** policy in a previous step, and attached it to a service group, you can now tell AppOmni to scan your system and report on the extent to which the rules in this policy are being carried out for the relevant roles in the service group.
+1. **Run policy scan**. Having created the *ExternalUserPolicy* and attached it to the *AcmeExternalAccess* service group, you can now tell AppOmni to scan your system and report on the extent to which the rules in this policy are being carried out for the AcmeExternalUser1 role in the service group.
 
    To do this:
   
