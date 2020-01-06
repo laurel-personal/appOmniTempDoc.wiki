@@ -438,7 +438,7 @@ Here is a basic outline of the setup tasks you need to do.
 
    Select **Save & Configure**.
 
-   For this Salesforce-specific example, **set whatever rules you want this policy to have to govern access** to various Salesforce target objects.
+   For this Salesforce-specific example, **set whatever rules you want this policy to use to govern access** to various Salesforce target objects.
 
 1. **Create service group.** A service group binds a role (or roles) to a policy (or policies). This tells AppOmni to apply the given policy (or policies) to the specified role (or roles) when it scans the data access at a monitored service.
 
