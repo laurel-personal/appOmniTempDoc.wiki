@@ -481,9 +481,9 @@ Here is a basic outline of the setup tasks you need to do.
   
    **Policies** > select ExternalUserPolicy > **Scan**
 
-   To the right of the **Policy Summary** heading, AppOmni displays an **Open Issues** integer that shows you the places where this policy's objectives are not being met, with regard to the roles specified in the service policy.
+   AppOmni displays the results of the scan in the **Policy Summary** section. To the right of the **Policy Summary** heading, take a look at the **Open Issues** button. The integer displayed in this button shows you how many times this policy's objectives are not being met, with regard to the what the roles in this service policy can currently do.
 
-   Click the **some-integer Open Issues** button to display specific target object information that tells you what roles have access to information that you don't want them to have, and what Salesforce-specific actions you can to to correct this.
+   Click the **Open Issues** button to display specific target object information that tells you what roles have access to information that you don't want them to have, and what Salesforce-specific actions you can do to correct this.
 
 1. **Setup notifications.** Having observed AppOmni's power to compare your desired data access to what's actually happening with your users (via an AppOmni policy scan), you may want to get alerted on any access changes that a future AppOmni scan may discover.
 
