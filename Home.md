@@ -466,7 +466,7 @@ Here is a basic outline of the setup tasks you need to do.
    
    From the **role drop down list**, select Acme External User 1.
 
-   **Add to Service Group""
+   **Add to Service Group**
 
    Now add a policy. From the **AcmeExternalAccess** page, select **Add Policy**.
 
